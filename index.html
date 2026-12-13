@@ -1,0 +1,2492 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Digital Village Academy — Pusat Pelatihan AI dan Kreativitas Konten Digital Desa oleh PT Web Digital Marketing." />
+  <title>AI Digital Village Academy — Pusat Pelatihan AI & Konten Digital Desa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            village: {
+              navy: '#0b1936',
+              blue: '#1d4ed8',
+              teal: '#0d9488',
+              gold: '#f59e0b',
+              amber: '#fbbf24'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.4); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.7); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @media print {
+      header, .no-print, #toastContainer { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Toast Notification Container (Replaces alert) -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-[72px] gap-3">
+        <!-- Brand Logo & Title (Top-Left Corner with LOGON00E_3.png + Crisp Vector Fallback) -->
+        <a href="#top" class="flex items-center gap-3 shrink-0 group">
+          <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white border border-slate-200/90 dark:border-slate-700 p-1 shadow-md flex items-center justify-center overflow-hidden group-hover:scale-105 transition">
+            <img
+              id="headerLogoImg"
+              src="LOGON00E_3.png"
+              alt="Logo PT WEB Digital Marketing - AI Digital Village Academy 2026"
+              class="w-full h-full object-contain"
+              onerror="this.style.display='none'; document.getElementById('headerLogoFallback').classList.remove('hidden');"
+            />
+            <!-- Precision SVG Fallback matching LOGON00E_3.png -->
+            <svg id="headerLogoFallback" class="hidden w-full h-full" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="wBlueGrad" x1="15" y1="20" x2="75" y2="75" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="55%" stop-color="#0284c7"/>
+                  <stop offset="100%" stop-color="#1e3a8a"/>
+                </linearGradient>
+                <linearGradient id="ringSilverGrad" x1="55" y1="18" x2="105" y2="75" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#e2e8f0"/>
+                  <stop offset="50%" stop-color="#94a3b8"/>
+                  <stop offset="100%" stop-color="#475569"/>
+                </linearGradient>
+              </defs>
+              <!-- Pixel squares above W -->
+              <rect x="42" y="16" width="5" height="5" rx="1" fill="#0284c7"/>
+              <rect x="50" y="10" width="6" height="6" rx="1" fill="#38bdf8"/>
+              <rect x="58" y="6" width="5" height="5" rx="1" fill="#0284c7"/>
+              <rect x="56" y="16" width="6" height="6" rx="1" fill="#2563eb"/>
+              <rect x="49" y="23" width="5" height="5" rx="1" fill="#38bdf8"/>
+              <!-- Silver C-arc -->
+              <path d="M58 22H82C96 22 104 33 104 47C104 61 95 72 80 72H76C87 67 93 58 93 47C93 36 86 28 75 28H55L58 22Z" fill="url(#ringSilverGrad)"/>
+              <!-- Blue W -->
+              <path d="M18 24H30L41 51L50 32L59 51L70 24H81L62 71H56L49 56L42 71H36L18 24Z" fill="url(#wBlueGrad)"/>
+              <!-- Blue 3 -->
+              <path d="M74 36H91L84 46C90 47 93 51 93 57C93 65 86 71 76 71C69 71 64 68 62 64L68 58C70 61 73 63 76 63C80 63 83 60 83 57C83 53 80 51 74 51H72L78 43H70L74 36Z" fill="url(#wBlueGrad)"/>
+              <!-- PT WEB DIGITAL MARKETING label -->
+              <text x="60" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="13" fill="#1e3a8a">PT WEB</text>
+              <text x="60" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="6.2" letter-spacing="0.8" fill="#475569">DIGITAL MARKETING</text>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="flex items-center gap-1.5">
+              <span class="font-black text-sm sm:text-base tracking-tight text-slate-900 dark:text-white">
+                AI <span class="text-blue-600 dark:text-teal-400">Digital Village</span> Academy
+              </span>
+            </div>
+            <div class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+              PT Web Digital Marketing
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop 6 Menu Links -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-1">
+          <a href="#daftar" data-nav="daftar" class="nav-link px-3.5 py-2 rounded-xl text-xs font-extrabold tracking-wide uppercase transition bg-blue-600 text-white">DAFTAR</a>
+          <a href="#profil" data-nav="profil" class="nav-link px-3.5 py-2 rounded-xl text-xs font-extrabold tracking-wide uppercase text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">PROFIL</a>
+          <a href="#materi" data-nav="materi" class="nav-link px-3.5 py-2 rounded-xl text-xs font-extrabold tracking-wide uppercase text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">MATERI</a>
+          <a href="#tugas" data-nav="tugas" class="nav-link px-3.5 py-2 rounded-xl text-xs font-extrabold tracking-wide uppercase text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">TUGAS</a>
+          <a href="#sertifikat" data-nav="sertifikat" class="nav-link px-3.5 py-2 rounded-xl text-xs font-extrabold tracking-wide uppercase text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">SERTIFIKAT</a>
+          <a href="#review" data-nav="review" class="nav-link px-3.5 py-2 rounded-xl text-xs font-extrabold tracking-wide uppercase text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">REVIEW</a>
+        </nav>
+
+        <!-- Controls: Language, Theme & Print -->
+        <div class="flex items-center gap-1.5 sm:gap-2 no-print">
+          <button id="langToggle" type="button" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-800 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition flex items-center gap-1" title="Switch Language">
+            <span>🌐</span>
+            <span id="langLabel">ID / EN</span>
+          </button>
+          <button id="themeToggle" type="button" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-800 hover:bg-amber-500 hover:text-slate-950 transition flex items-center gap-1" title="Dark / Light Mode">
+            <span id="themeIcon">🌙</span>
+            <span id="themeLabel" class="hidden sm:inline">Dark</span>
+          </button>
+          <button id="printPageBtn" type="button" onclick="window.print()" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-800 hover:bg-teal-600 hover:text-white transition flex items-center gap-1" title="Print Page">
+            <span>🖨️</span>
+            <span class="hidden md:inline" data-i18n="printBtn">Print</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile & Tablet Scrollable 6 Menu Bar -->
+      <div class="xl:hidden flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2 border-t border-slate-100 dark:border-slate-800">
+        <a href="#daftar" data-nav="daftar" class="nav-link shrink-0 px-3 py-1.5 rounded-lg text-xs font-extrabold uppercase bg-blue-600 text-white">📝 DAFTAR</a>
+        <a href="#profil" data-nav="profil" class="nav-link shrink-0 px-3 py-1.5 rounded-lg text-xs font-extrabold uppercase bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">👤 PROFIL</a>
+        <a href="#materi" data-nav="materi" class="nav-link shrink-0 px-3 py-1.5 rounded-lg text-xs font-extrabold uppercase bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">📚 MATERI</a>
+        <a href="#tugas" data-nav="tugas" class="nav-link shrink-0 px-3 py-1.5 rounded-lg text-xs font-extrabold uppercase bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">🎬 TUGAS</a>
+        <a href="#sertifikat" data-nav="sertifikat" class="nav-link shrink-0 px-3 py-1.5 rounded-lg text-xs font-extrabold uppercase bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">🏆 SERTIFIKAT</a>
+        <a href="#review" data-nav="review" class="nav-link shrink-0 px-3 py-1.5 rounded-lg text-xs font-extrabold uppercase bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">⭐ REVIEW</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-12">
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0b1f44] via-[#174ea6] to-[#0d9488] text-white p-6 sm:p-10 lg:p-14 shadow-2xl border border-white/15">
+      <div class="pointer-events-none absolute -right-24 -top-24 w-96 h-96 rounded-full bg-amber-400/20 blur-3xl"></div>
+      <div class="pointer-events-none absolute -left-24 -bottom-24 w-80 h-80 rounded-full bg-teal-300/20 blur-3xl"></div>
+
+      <div class="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-sm text-xs font-bold tracking-wider uppercase text-amber-300">
+            <span>✨</span>
+            <span data-i18n="heroBadge">Pusat Pelatihan AI dan Kreativitas Konten Digital Desa</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]">
+            <span data-i18n="heroTitleMain">AI untuk Desa,</span><br/>
+            <span class="text-amber-300" data-i18n="heroTitleSub">Desa Lebih Maju!</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-blue-100 max-w-2xl leading-relaxed" data-i18n="heroDesc">
+            Empowering Villages with AI & Digital Skills — Pelatihan praktis berbasis AI dan kreativitas konten digital untuk perangkat desa, pemuda karang taruna, pelaku UMKM, dan pegiat wisata lokal.
+          </p>
+
+          <!-- Tagline Pill -->
+          <div class="inline-block px-4 py-2 rounded-2xl bg-slate-950/35 border border-amber-300/40 font-extrabold text-sm sm:text-base text-amber-200 tracking-wide">
+            🚀 Belajar • Praktik • Berkarya <span class="text-white/60 mx-1">|</span> <span class="italic font-semibold text-teal-200">Learn • Practice • Create</span>
+          </div>
+
+          <!-- 4 Required Pill Badges -->
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-sm text-xs sm:text-sm font-bold text-white">
+              ⏱️ <span data-i18n="pillDuration">1 hari • 6–8 jam</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-sm text-xs sm:text-sm font-bold text-white">
+              🌐 <span data-i18n="pillBilingual">Indonesia + English</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-sm text-xs sm:text-sm font-bold text-white">
+              💻 <span data-i18n="pillPractice">Praktik langsung</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-sm text-xs sm:text-sm font-bold text-amber-200">
+              🏆 <span data-i18n="pillCert">Sertifikat berbasis tugas</span>
+            </span>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2 no-print">
+            <a href="#daftar" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-black text-base shadow-lg shadow-amber-500/25 transform hover:-translate-y-0.5 transition">
+              <span data-i18n="ctaStart">Daftar Sekarang!</span>
+              <span>➔</span>
+            </a>
+            <a href="#materi" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-sm transition">
+              <span>📚</span>
+              <span data-i18n="ctaModules">Lihat 6 Modul Pelatihan</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Card: Benefits & Key Highlights -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/25 rounded-3xl p-6 space-y-5 shadow-xl">
+            <div class="flex items-center justify-between border-b border-white/15 pb-3">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300" data-i18n="benefitsHeader">Manfaat Pelatihan / Benefits</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-500/25 text-emerald-200 text-xs font-bold" data-i18n="heroBadgeSide">1 Hari Intensif</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="bg-slate-950/30 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-2xl mb-1">🚀</div>
+                <div class="font-bold text-sm" data-i18n="ben1">Tingkatkan Keterampilan Digital</div>
+              </div>
+              <div class="bg-slate-950/30 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-2xl mb-1">📈</div>
+                <div class="font-bold text-sm" data-i18n="ben2">Promosikan Potensi Desa</div>
+              </div>
+              <div class="bg-slate-950/30 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-2xl mb-1">🏪</div>
+                <div class="font-bold text-sm" data-i18n="ben3">Dukung UMKM Desa</div>
+              </div>
+              <div class="bg-slate-950/30 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-2xl mb-1">🤝</div>
+                <div class="font-bold text-sm" data-i18n="ben4">Bangun Komunitas Digital</div>
+              </div>
+            </div>
+            <div class="bg-gradient-to-r from-amber-400/20 to-teal-400/20 border border-amber-300/30 rounded-2xl p-4 text-xs sm:text-sm text-blue-50">
+              <strong class="text-amber-300" data-i18n="toolsBannerTitle">Tools yang Dipraktikkan:</strong>
+              <span data-i18n="toolsBannerList">ChatGPT / Gemini AI, Canva Desain Poster, CapCut Video Vertikal 9:16, & Studio Storyboard Interaktif.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: DAFTAR (REGISTRATION) -->
+    <section id="daftar" class="scroll-mt-24">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden">
+        <div class="bg-gradient-to-r from-blue-700 to-teal-600 px-6 py-5 text-white flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Menu 01 • Registration</span>
+            <h2 class="text-2xl sm:text-3xl font-black" data-i18n="sec1Title">Pendaftaran Peserta Pelatihan</h2>
+          </div>
+          <span class="px-3.5 py-1.5 rounded-full bg-white/15 text-xs font-bold" data-i18n="sec1Badge">Terbuka untuk Desa, UMKM & Umum</span>
+        </div>
+
+        <div class="p-6 sm:p-8 grid lg:grid-cols-12 gap-8">
+          <!-- Registration Form -->
+          <form id="regForm" class="lg:col-span-7 space-y-4" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-bold mb-1.5" for="regName" data-i18n="regNameLabel">Nama Lengkap *</label>
+                <input id="regName" type="text" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-1.5" for="regVillage" data-i18n="regVillageLabel">Asal Desa / Kota / Kabupaten *</label>
+                <input id="regVillage" type="text" required placeholder="Contoh: Desa Sumberejo, Kab. Sleman" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-bold mb-1.5" for="regWa" data-i18n="regWaLabel">Nomor WhatsApp *</label>
+                <input id="regWa" type="tel" required placeholder="Contoh: 0855 1236 277" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-1.5" for="regCategory" data-i18n="regCatLabel">Peran / Kategori *</label>
+                <select id="regCategory" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none transition">
+                  <option value="Perangkat Desa / BPD">Perangkat Desa / BPD</option>
+                  <option value="Pelaku UMKM / BUMDes">Pelaku UMKM / BUMDes</option>
+                  <option value="Karang Taruna / Pemuda Desa">Karang Taruna / Pemuda Desa</option>
+                  <option value="Pegiat Wisata / Pokdarwis">Pegiat Wisata / Pokdarwis</option>
+                  <option value="Pelajar / Mahasiswa / Umum">Pelajar / Mahasiswa / Umum</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5" for="regEmail" data-i18n="regEmailLabel">Email (Opsional)</label>
+              <input id="regEmail" type="email" placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="submit" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm shadow-md flex items-center gap-2 transition">
+                <span>💬</span>
+                <span data-i18n="regSubmitBtn">Daftar & Kirim ke WhatsApp (0855 1236 277)</span>
+              </button>
+              <button type="button" id="regSaveOnlyBtn" class="px-5 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-sm transition" data-i18n="regSaveLocalBtn">
+                Simpan Profil Peserta
+              </button>
+            </div>
+          </form>
+
+          <!-- Registration Preview & Info Card -->
+          <div class="lg:col-span-5 flex flex-col justify-between bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-6 border border-slate-200 dark:border-slate-700">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-teal-600 dark:text-teal-400" data-i18n="regPreviewTitle">Kartu Konfirmasi Peserta</span>
+                <span id="regStatusBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">Belum Terdaftar</span>
+              </div>
+              <div id="regConfirmationBox" class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm space-y-2">
+                <p class="text-slate-500 dark:text-slate-400 text-xs" data-i18n="regEmptyHint">Isi formulir di samping untuk membuat kartu peserta otomatis (terhubung langsung ke form Tugas & Sertifikat).</p>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-2.5">
+              <div class="space-y-1">
+                <div class="font-bold text-slate-900 dark:text-white">📞 Admin & Fasilitator Pelatihan:</div>
+                <div>WhatsApp Resmi: <a href="https://wa.me/628551236277?text=Halo%20Admin%20AI%20Digital%20Village%20Academy" target="_blank" rel="noopener" class="font-bold text-blue-600 dark:text-blue-400 underline">0855 1236 277</a></div>
+                <div data-i18n="regAutoSyncNote">Data nama & desa Anda akan otomatis terisi pada formulir Tugas Akhir & E-Sertifikat.</div>
+              </div>
+              <div class="pt-2 border-t border-slate-200/70 dark:border-slate-700/70 flex items-center justify-between no-print">
+                <span class="text-[11px] text-slate-400">Kontrol Administrator</span>
+                <button type="button" id="openAdminResetModalBtn" class="px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-900/70 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 font-bold text-[11px] transition flex items-center gap-1">
+                  <span>🔒</span>
+                  <span data-i18n="adminResetRegBtn">Kosongkan Pendaftaran (Admin)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin-Only Modal for Clearing Registration Data -->
+      <div id="adminResetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4 no-print">
+        <div class="w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 p-6 shadow-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-black text-lg text-slate-900 dark:text-white flex items-center gap-2">
+              <span>🔐</span>
+              <span>Verifikasi Admin</span>
+            </h3>
+            <button type="button" id="closeAdminModalBtn" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold hover:bg-slate-200 transition">✕</button>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+            Hanya <strong>Admin / Fasilitator</strong> yang dapat mengosongkan data pendaftaran peserta. Masukkan PIN Admin untuk melanjutkan:
+          </p>
+          <div>
+            <input id="adminPinInput" type="password" inputmode="numeric" placeholder="Masukkan PIN Admin..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm outline-none focus:ring-2 focus:ring-rose-500" />
+            <p class="text-[11px] text-slate-400 mt-1.5">Gunakan PIN Admin (default: <code class="font-mono font-bold text-slate-600 dark:text-slate-300">123627</code>).</p>
+          </div>
+          <div class="flex items-center justify-end gap-2 pt-2">
+            <button type="button" id="cancelAdminModalBtn" class="px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs sm:text-sm font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition">Batal</button>
+            <button type="button" id="confirmAdminClearBtn" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-extrabold shadow transition">Kosongkan Data Pendaftaran</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PROFIL (TRAINER & ORGANIZER PROFILE) -->
+    <section id="profil" class="scroll-mt-24">
+      <div class="bg-gradient-to-br from-[#0b1f44] via-[#122e66] to-[#0e3c6e] text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-blue-800/60 relative overflow-hidden">
+        <div class="pointer-events-none absolute right-0 bottom-0 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 space-y-8">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-5">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Menu 02 • Trainer & Organizer Profile</span>
+              <h2 class="text-2xl sm:text-4xl font-black mt-1" data-i18n="sec2Title">Profil Pemateri & Penyelenggara</h2>
+            </div>
+            <!-- PT Web Digital Marketing Emblem with LOGON00E_3.png -->
+            <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-white/20">
+              <div class="w-12 h-12 rounded-xl bg-white p-1 flex items-center justify-center shadow overflow-hidden">
+                <img
+                  src="LOGON00E_3.png"
+                  alt="Logo PT WEB Digital Marketing"
+                  class="w-full h-full object-contain"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <span class="hidden font-black text-blue-700 text-lg">W3</span>
+              </div>
+              <div>
+                <div class="font-black text-sm tracking-wide">PT WEB DIGITAL MARKETING</div>
+                <div class="text-[11px] text-amber-300 font-semibold">AI Digital Village Academy</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <!-- Left Avatar & Quote -->
+            <div class="lg:col-span-4 space-y-5">
+              <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 text-center space-y-4">
+                <div class="w-28 h-28 mx-auto rounded-full bg-gradient-to-tr from-amber-400 via-teal-400 to-blue-500 p-1 shadow-xl">
+                  <div class="w-full h-full rounded-full bg-slate-900 flex flex-col items-center justify-center text-white">
+                    <span class="text-3xl font-black tracking-tighter text-amber-300">LS</span>
+                    <span class="text-[10px] uppercase tracking-widest text-teal-300 font-bold">Founder</span>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="text-2xl font-black text-amber-300">Latif Safruddin</h3>
+                  <p class="text-xs sm:text-sm font-semibold text-blue-100 mt-1" data-i18n="trainerRoles">
+                    Penggerak Sosial | Pemerhati Desa | Konsultan AI & Pengembang Digital
+                  </p>
+                </div>
+                <div class="inline-block px-3.5 py-1.5 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-bold">
+                  “Berkarya untuk Sesama”
+                </div>
+              </div>
+
+              <!-- Quote Box -->
+              <blockquote class="bg-gradient-to-br from-amber-400 to-yellow-500 text-slate-950 rounded-2xl p-5 shadow-lg">
+                <p class="font-serif italic font-bold text-sm sm:text-base leading-relaxed">
+                  “Sebaik-baiknya manusia adalah mereka yang mampu memberikan manfaat bagi sesama. Berkarya tidak harus menunggu kaya, bergerak tidak harus menunggu sempurna.”
+                </p>
+                <footer class="mt-2 text-xs font-black uppercase tracking-wider text-slate-900">— Latif Safruddin —</footer>
+              </blockquote>
+            </div>
+
+            <!-- Right Biodata, Contact & Expertise -->
+            <div class="lg:col-span-8 space-y-6">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <!-- Biodata Singkat -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 space-y-3">
+                  <div class="inline-block px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black uppercase" data-i18n="bioHeader">👤 Biodata Singkat</div>
+                  <dl class="text-xs sm:text-sm space-y-2 text-blue-50">
+                    <div class="flex justify-between gap-2 border-b border-white/10 pb-1.5"><dt class="text-blue-200" data-i18n="bioNameLbl">Nama Lengkap:</dt><dd class="font-bold text-right">Latif Safruddin</dd></div>
+                    <div class="flex justify-between gap-2 border-b border-white/10 pb-1.5"><dt class="text-blue-200" data-i18n="bioBirthLbl">Tempat, Tgl Lahir:</dt><dd class="font-bold text-right">Jepara, 24 Desember 1978</dd></div>
+                    <div class="flex justify-between gap-2 border-b border-white/10 pb-1.5"><dt class="text-blue-200" data-i18n="bioNatLbl">Kewarganegaraan:</dt><dd class="font-bold text-right">Indonesia</dd></div>
+                    <div class="flex justify-between gap-2 border-b border-white/10 pb-1.5"><dt class="text-blue-200" data-i18n="bioProfLbl">Profesi:</dt><dd class="font-bold text-right">Pengusaha, Konsultan AI, Pengembang Web</dd></div>
+                    <div class="flex justify-between gap-2 border-b border-white/10 pb-1.5"><dt class="text-blue-200" data-i18n="bioRoleLbl">Jabatan:</dt><dd class="font-bold text-right">Founder PT Web Digital Marketing</dd></div>
+                    <div class="flex justify-between gap-2 border-b border-white/10 pb-1.5"><dt class="text-blue-200" data-i18n="bioOrgLbl">Organisasi:</dt><dd class="font-bold text-right">Sekretaris BPD Desa Sumberejo</dd></div>
+                    <div class="flex justify-between gap-2"><dt class="text-blue-200" data-i18n="bioFieldLbl">Bidang Kegiatan:</dt><dd class="font-bold text-right">Sosial, Pemberdayaan Masyarakat & Digitalisasi</dd></div>
+                  </dl>
+                </div>
+
+                <!-- Alamat & Kontak -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 space-y-3">
+                  <div class="inline-block px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black uppercase" data-i18n="contactHeader">📞 Alamat dan Kontak</div>
+                  <ul class="text-xs sm:text-sm space-y-2.5 text-blue-50">
+                    <li class="flex items-start gap-2.5">
+                      <span>🏠</span>
+                      <div><span class="text-blue-200 block text-xs" data-i18n="addrLbl">Alamat:</span><strong>Jl. Kaliurang KM 10, Sleman, D.I. Yogyakarta</strong></div>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span>🌐</span>
+                      <div>
+                        <span class="text-blue-200 block text-xs">Website:</span>
+                        <a href="https://www.latifsafruddin.online" target="_blank" rel="noopener" class="font-bold text-amber-300 hover:underline block">www.latifsafruddin.online</a>
+                        <a href="https://www.ptwebdigitalmarketing.my.id" target="_blank" rel="noopener" class="font-bold text-amber-300 hover:underline block">www.ptwebdigitalmarketing.my.id</a>
+                      </div>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span>✉️</span>
+                      <div><span class="text-blue-200 block text-xs">Email:</span><a href="mailto:latifsafruddin2222@gmail.com" class="font-bold hover:underline">latifsafruddin2222@gmail.com</a></div>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span>💬</span>
+                      <div><span class="text-blue-200 block text-xs">WhatsApp:</span><a href="https://wa.me/628551236277" target="_blank" rel="noopener" class="font-bold text-emerald-300 hover:underline">0855 1236 277</a></div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Tentang Saya & Bidang Keahlian -->
+              <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 space-y-4">
+                <div>
+                  <div class="inline-block px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black uppercase mb-2" data-i18n="aboutMeHeader">✒️ Tentang Saya</div>
+                  <p class="text-xs sm:text-sm text-blue-50 leading-relaxed" data-i18n="aboutMeText">
+                    Latif Safruddin adalah seorang penggerak sosial, pemerhati desa, pengusaha, dan pengembang digital yang peduli terhadap pemberdayaan masyarakat serta pemanfaatan teknologi untuk kemajuan bersama. Melalui PT Web Digital Marketing, kami mengembangkan solusi digital: website, aplikasi (Aplikasi RT Pintar, Data Wargaku), konsultasi AI, digital marketing, dan inovasi untuk UMKM, lembaga, organisasi, dan desa.
+                  </p>
+                </div>
+
+                <div>
+                  <div class="inline-block px-3 py-1 rounded-full bg-teal-400 text-slate-950 text-xs font-black uppercase mb-2.5" data-i18n="skillsHeader">⭐ Bidang Keahlian dan Aktivitas</div>
+                  <div class="grid sm:grid-cols-2 gap-2 text-xs sm:text-sm font-semibold">
+                    <div class="flex items-center gap-2 bg-slate-950/30 px-3 py-2 rounded-xl"><span>✅</span> <span data-i18n="skill1">Pemberdayaan masyarakat & pengembangan desa</span></div>
+                    <div class="flex items-center gap-2 bg-slate-950/30 px-3 py-2 rounded-xl"><span>✅</span> <span data-i18n="skill2">Konsultasi dan implementasi teknologi AI</span></div>
+                    <div class="flex items-center gap-2 bg-slate-950/30 px-3 py-2 rounded-xl"><span>✅</span> <span data-i18n="skill3">Pengembangan website & aplikasi digital</span></div>
+                    <div class="flex items-center gap-2 bg-slate-950/30 px-3 py-2 rounded-xl"><span>✅</span> <span data-i18n="skill4">Digital marketing & pengembangan UMKM</span></div>
+                    <div class="flex items-center gap-2 bg-slate-950/30 px-3 py-2 rounded-xl"><span>✅</span> <span data-i18n="skill5">Content creator dan media digital</span></div>
+                    <div class="flex items-center gap-2 bg-slate-950/30 px-3 py-2 rounded-xl"><span>✅</span> <span data-i18n="skill6">Relawan sosial dan kegiatan keagamaan</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MATERI (STATS, PROGRESS, AGENDA, 6 MODULES, PROMPT LAB, STORYBOARD, GUIDELINES) -->
+    <section id="materi" class="scroll-mt-24 space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-slate-200 dark:border-slate-800">
+          <div class="space-y-3">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400">Menu 03 • Curriculum & Interactive Labs</span>
+              <h2 class="text-2xl sm:text-3xl font-black mt-1" data-i18n="sec3Title">Materi Pelatihan & Laboratorium Praktik</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-1" data-i18n="sec3Sub">Buka setiap modul, ikuti langkah praktiknya, dan centang progres belajar Anda.</p>
+            </div>
+
+            <!-- Training Overview Stats -->
+            <div class="grid grid-cols-3 gap-3 max-w-lg pt-1">
+              <div class="p-3 rounded-2xl bg-blue-50 dark:bg-blue-950/50 border border-blue-100 dark:border-blue-900/60">
+                <div class="text-xl sm:text-2xl font-black text-blue-600 dark:text-blue-400">6</div>
+                <div class="text-xs font-bold text-slate-600 dark:text-slate-300" data-i18n="statModules">modul inti</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-teal-50 dark:bg-teal-950/50 border border-teal-100 dark:border-teal-900/60">
+                <div class="text-xl sm:text-2xl font-black text-teal-600 dark:text-teal-400">30–60s</div>
+                <div class="text-xs font-bold text-slate-600 dark:text-slate-300" data-i18n="statVideo">video akhir</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/50 border border-amber-100 dark:border-amber-900/60">
+                <div class="text-xl sm:text-2xl font-black text-amber-600 dark:text-amber-400">1 hari</div>
+                <div class="text-xs font-bold text-slate-600 dark:text-slate-300" data-i18n="statDay">pelatihan intensif</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Widget -->
+          <div class="w-full lg:w-80 bg-slate-50 dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 shrink-0">
+            <div class="flex items-center justify-between text-xs font-extrabold mb-2">
+              <span data-i18n="progressLabel">Progres Belajar Anda</span>
+              <span id="progressPercentText" class="text-teal-600 dark:text-teal-400 text-base">0%</span>
+            </div>
+            <div class="w-full h-3 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+              <div id="progressBarFill" class="h-full bg-gradient-to-r from-blue-600 to-teal-500 transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <div class="flex items-center justify-between mt-2.5">
+              <span id="progressCountText" class="text-xs text-slate-500 dark:text-slate-400">0 / 6 modul selesai</span>
+              <button type="button" id="resetProgressBtn" class="text-xs font-bold text-rose-600 dark:text-rose-400 hover:underline no-print" data-i18n="resetBtn">Reset Progres</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1-Day Agenda Accordion -->
+        <div>
+          <button type="button" id="agendaToggleBtn" class="w-full flex items-center justify-between p-4 rounded-2xl bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900/60 text-left hover:bg-blue-100/70 dark:hover:bg-blue-950/70 transition">
+            <div class="flex items-center gap-3">
+              <span class="text-xl">🗓️</span>
+              <div>
+                <div class="font-extrabold text-sm sm:text-base text-blue-900 dark:text-blue-200" data-i18n="agendaTitle">Agenda Pelatihan 1 Hari (7 Jam Efektif)</div>
+                <div class="text-xs text-blue-700 dark:text-blue-300" data-i18n="agendaHint">Klik untuk melihat susunan jadwal sesi dari pukul 08.00 – 15.30 WIB</div>
+              </div>
+            </div>
+            <span id="agendaChevron" class="font-black text-blue-700 dark:text-blue-300 text-lg">▼</span>
+          </button>
+          <div id="agendaPanel" class="hidden mt-3 grid sm:grid-cols-2 gap-2.5"></div>
+        </div>
+
+        <!-- 6 Core Modules Accordion List -->
+        <div id="modulesContainer" class="grid md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Interactive Labs: Prompt Lab & Storyboard Studio -->
+      <div class="grid lg:grid-cols-2 gap-6">
+        <!-- Laboratorium Prompt AI -->
+        <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-blue-600 dark:text-blue-400">Interactive Lab 01</span>
+              <h3 class="text-xl sm:text-2xl font-black mt-0.5" data-i18n="promptLabTitle">🤖 Laboratorium Prompt AI Desa</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400" data-i18n="promptLabDesc">Pilih topik, audiens, dan format konten. Salin prompt terstruktur ini ke ChatGPT atau Gemini.</p>
+            </div>
+
+            <div class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1" for="promptTopic" data-i18n="promptTopicLbl">Topik / Potensi Desa</label>
+                <input id="promptTopic" type="text" placeholder="Contoh: Festival Panen Kopi & Wisata Desa Sumberejo" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+              </div>
+              <div class="grid sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1" for="promptAudience" data-i18n="promptAudLbl">Target Audiens</label>
+                  <select id="promptAudience" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm outline-none">
+                    <option value="Warga Desa & Pemuda">Warga Desa & Pemuda</option>
+                    <option value="Wisatawan Domestik & Keluarga">Wisatawan & Keluarga</option>
+                    <option value="Calon Pembeli Produk UMKM">Calon Pembeli UMKM</option>
+                    <option value="Mitra Pemerintah & Investor">Mitra & Pemerintah</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1" for="promptFormat" data-i18n="promptFmtLbl">Format Konten</label>
+                  <select id="promptFormat" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm outline-none">
+                    <option value="Naskah Video Vertikal 45 Detik (Reels/TikTok)">Naskah Video 45 Detik</option>
+                    <option value="Caption Media Sosial & Hashtag">Caption Media Sosial</option>
+                    <option value="Teks Poster Promosi & Ajakan">Teks Poster Promosi</option>
+                    <option value="Berita Kegiatan Website Desa">Berita Website Desa</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-slate-900 text-emerald-300 font-mono text-xs sm:text-sm p-4 rounded-2xl border border-slate-700 whitespace-pre-wrap leading-relaxed" id="promptResultBox"></div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5 pt-2 no-print">
+            <button type="button" id="generatePromptBtn" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm transition" data-i18n="genPromptBtn">⚡ Perbarui Prompt</button>
+            <button type="button" id="copyPromptBtn" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs sm:text-sm transition" data-i18n="copyPromptBtn">📋 Salin Prompt</button>
+          </div>
+        </div>
+
+        <!-- Studio Storyboard Video -->
+        <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400">Interactive Lab 02</span>
+              <h3 class="text-xl sm:text-2xl font-black mt-0.5" data-i18n="storyLabTitle">🎬 Studio Storyboard Video 4 Adegan</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400" data-i18n="storyLabDesc">Rancang alur video vertikal 9:16 (30–60 detik) sebelum mulai merekam di lapangan.</p>
+            </div>
+
+            <div id="storyboardFields" class="space-y-3"></div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5 pt-2 no-print">
+            <button type="button" id="copyStoryBtn" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm transition" data-i18n="copyStoryBtn">📋 Salin Storyboard</button>
+            <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-xs sm:text-sm transition" data-i18n="printStoryBtn">🖨️ Cetak / PDF</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Safe & Responsible AI Guidelines (Lakukan vs Hindari) -->
+      <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg">
+        <div class="mb-5">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-amber-600 dark:text-amber-400">Etika & Keamanan Digital</span>
+          <h3 class="text-xl sm:text-2xl font-black mt-0.5" data-i18n="ethicsTitle">🛡️ Panduan Penggunaan AI yang Aman & Bertanggung Jawab</h3>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60">
+            <h4 class="font-black text-emerald-800 dark:text-emerald-300 text-base mb-2.5" data-i18n="doHeader">✅ Lakukan (Do)</h4>
+            <ul class="space-y-2 text-xs sm:text-sm text-emerald-950 dark:text-emerald-100 list-disc pl-5">
+              <li data-i18n="doItem1">Verifikasi nama tokoh, tanggal kegiatan, lokasi, angka statistik, dan kontak layanan resmi desa.</li>
+              <li data-i18n="doItem2">Minta persetujuan warga yang wajahnya direkam; libatkan orang tua/wali jika melibatkan anak-anak.</li>
+              <li data-i18n="doItem3">Gunakan rekaman asli desa, foto dokumentasi sendiri, atau musik bebas hak cipta (royalty-free).</li>
+            </ul>
+          </div>
+          <div class="p-5 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/60">
+            <h4 class="font-black text-rose-800 dark:text-rose-300 text-base mb-2.5" data-i18n="dontHeader">🚫 Hindari (Don't)</h4>
+            <ul class="space-y-2 text-xs sm:text-sm text-rose-950 dark:text-rose-100 list-disc pl-5">
+              <li data-i18n="dontItem1">Memasukkan NIK, nomor KK, data bansos pribadi, kata sandi, atau dokumen rahasia desa ke AI publik.</li>
+              <li data-i18n="dontItem2">Mempublikasikan informasi yang belum diperiksa kebenarannya atau bersifat hoaks/sensasional.</li>
+              <li data-i18n="dontItem3">Menggunakan logo instansi, foto, atau lagu komersial tanpa izin penggunaan resmi.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TUGAS (FINAL PROJECT SUBMISSION) -->
+    <section id="tugas" class="scroll-mt-24">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden">
+        <div class="bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 px-6 py-5 text-slate-950 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-black uppercase tracking-widest text-slate-900/80">Menu 04 • Final Project Submission</span>
+            <h2 class="text-2xl sm:text-3xl font-black" data-i18n="sec4Title">Tugas Akhir: Video Promosi Desa (30–60 Detik)</h2>
+          </div>
+          <span class="px-3.5 py-1.5 rounded-full bg-slate-950 text-amber-300 text-xs font-extrabold">Format Vertikal 9:16</span>
+        </div>
+
+        <div class="p-6 sm:p-8 grid lg:grid-cols-12 gap-8">
+          <!-- Left: 5 Project Requirements Checklist & Status -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-3">
+              <h3 class="font-black text-base sm:text-lg" data-i18n="taskSpecTitle">📋 5 Syarat & Kriteria Tugas Akhir</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300" data-i18n="taskSpecDesc">
+                Buat video pendek promosi potensi desa, produk UMKM, wisata lokal, budaya, atau layanan publik desa secara individu maupun kelompok.
+              </p>
+              <ul class="space-y-2 text-xs sm:text-sm">
+                <li class="flex items-start gap-2"><span class="text-teal-600 font-black">1.</span><span data-i18n="taskReq1"><strong>Tujuan & Audiens Jelas:</strong> Pesan utama mudah dipahami dalam 5 detik pertama.</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-600 font-black">2.</span><span data-i18n="taskReq2"><strong>Storyboard Minimal 4 Adegan:</strong> Mengikuti alur Pembuka, Potensi, Manfaat, dan Ajakan (CTA).</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-600 font-black">3.</span><span data-i18n="taskReq3"><strong>Video Vertikal 9:16 (30–60 Detik):</strong> Dilengkapi narasi suara atau subtitle jelas serta caption.</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-600 font-black">4.</span><span data-i18n="taskReq4"><strong>Verifikasi Fakta & Izin Aset:</strong> Data akurat serta izin warga, gambar, dan musik bebas hak cipta.</span></li>
+                <li class="flex items-start gap-2"><span class="text-teal-600 font-black">5.</span><span data-i18n="taskReq5"><strong>Kumpulkan Link Video & Naskah:</strong> Laporkan kepada fasilitator untuk penilaian kelulusan (min. 70/100).</span></li>
+              </ul>
+            </div>
+
+            <!-- Saved Submission Status Card -->
+            <div id="taskStatusCard" class="p-5 rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300" data-i18n="taskStatusTitle">Status Pengumpulan</span>
+                <span id="taskStatusBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Belum Dikirim</span>
+              </div>
+              <p id="taskStatusSummary" class="text-xs text-slate-600 dark:text-slate-300">Belum ada tugas akhir yang disimpan di perangkat ini.</p>
+            </div>
+          </div>
+
+          <!-- Right: Submission Form -->
+          <form id="taskForm" class="lg:col-span-7 space-y-4" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-bold mb-1.5" for="taskParticipantName" data-i18n="taskNameLbl">Nama Peserta / Ketua Kelompok *</label>
+                <input id="taskParticipantName" type="text" required placeholder="Nama lengkap peserta" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-amber-500 outline-none" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-1.5" for="taskProjectTitle" data-i18n="taskTitleLbl">Judul Proyek Video Desa *</label>
+                <input id="taskProjectTitle" type="text" required placeholder="Contoh: Pesona Wisata Embung Desa Sumberejo" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-amber-500 outline-none" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5" for="taskVideoLink" data-i18n="taskLinkLbl">Link Video (Google Drive / YouTube / TikTok) *</label>
+              <input id="taskVideoLink" type="url" required placeholder="https://drive.google.com/..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-amber-500 outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5" for="taskScriptSummary" data-i18n="taskScriptLbl">Ringkasan Naskah *</label>
+              <textarea id="taskScriptSummary" rows="4" required placeholder="Tuliskan ringkasan narasi video, pesan utama, serta caption promosi Anda..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-amber-500 outline-none"></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1 no-print">
+              <button type="submit" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-sm shadow-md flex items-center gap-2 transition">
+                <span>🚀</span>
+                <span data-i18n="taskSubmitBtn">Kirim Tugas ke WhatsApp (0855 1236 277)</span>
+              </button>
+              <button type="button" id="taskSaveLocalBtn" class="px-5 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-sm transition" data-i18n="taskLocalBtn">
+                Simpan Draft Lokal
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SERTIFIKAT (E-CERTIFICATE GENERATOR & PREVIEW) -->
+    <section id="sertifikat" class="scroll-mt-24">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden">
+        <div class="bg-gradient-to-r from-[#0b1f44] to-[#1d4ed8] px-6 py-5 text-white flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Menu 05 • Official E-Certificate</span>
+            <h2 class="text-2xl sm:text-3xl font-black" data-i18n="sec5Title">E-Sertifikat Kelulusan Pelatihan</h2>
+          </div>
+          <span class="px-3.5 py-1.5 rounded-full bg-amber-400 text-slate-950 text-xs font-black">1600 × 1130 px PNG</span>
+        </div>
+
+        <div class="p-6 sm:p-8 grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Controls & Requirements -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="p-5 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/60 space-y-2.5">
+              <h3 class="font-black text-amber-900 dark:text-amber-300 text-base" data-i18n="certReqHeader">🎓 Syarat Kelulusan Sertifikat</h3>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-amber-950 dark:text-amber-100 list-disc pl-5">
+                <li data-i18n="certReq1">Skor evaluasi tugas akhir video minimal <strong>70 / 100</strong>.</li>
+                <li data-i18n="certReq2">Seluruh aspek privasi warga, verifikasi fakta, dan izin aset terpenuhi.</li>
+                <li data-i18n="certReq3">Identitas peserta dan pengumpulan tugas diverifikasi penyelenggara.</li>
+              </ul>
+            </div>
+
+            <div class="space-y-3">
+              <div>
+                <label class="block text-sm font-bold mb-1" for="certNameInput" data-i18n="certNameLbl">Nama Lengkap Tercetak di Sertifikat *</label>
+                <input id="certNameInput" type="text" placeholder="Otomatis dari pendaftaran atau ketik manual" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none font-semibold" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-1" for="certOriginInput" data-i18n="certOriginLbl">Asal Desa / Kota / Kabupaten *</label>
+                <input id="certOriginInput" type="text" placeholder="Otomatis dari pendaftaran atau ketik manual" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-1" for="certDateInput" data-i18n="certDateLbl">Kota & Tanggal Penerbitan</label>
+                <input id="certDateInput" type="text" value="Yogyakarta, 13 Desember 2026" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-blue-500 outline-none" />
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-2">
+                <button type="button" id="downloadCertBtn" class="w-full sm:w-auto flex-1 px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-black text-sm shadow-lg flex items-center justify-center gap-2 transition">
+                  <span>⬇️</span>
+                  <span data-i18n="downloadCertBtn">Unduh Sertifikat PNG Resolusi Tinggi</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live High-Res Canvas Certificate Preview -->
+          <div class="lg:col-span-7 space-y-2">
+            <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+              <span class="font-bold uppercase tracking-wider" data-i18n="certPreviewLabel">Pratinjau Langsung E-Sertifikat (1600 × 1130 px)</span>
+              <span>ID: ADVA-2026-W3</span>
+            </div>
+            <div class="rounded-2xl overflow-hidden border-2 border-amber-400/70 shadow-2xl bg-slate-900">
+              <canvas id="certificateCanvas" class="w-full h-auto block"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: REVIEW (TESTIMONIALS & FEEDBACK) -->
+    <section id="review" class="scroll-mt-24">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden">
+        <div class="bg-gradient-to-r from-teal-600 to-blue-700 px-6 py-5 text-white flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Menu 06 • Alumni Testimonials & Rating</span>
+            <h2 class="text-2xl sm:text-3xl font-black" data-i18n="sec6Title">Ulasan & Testimoni Peserta</h2>
+          </div>
+          <div class="flex items-center gap-2 bg-white/15 px-4 py-1.5 rounded-full text-sm font-extrabold">
+            <span>⭐</span>
+            <span id="avgRatingDisplay">4.8 / 5.0</span>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 grid lg:grid-cols-12 gap-8">
+          <!-- Left: Submit Review Form -->
+          <form id="reviewForm" class="lg:col-span-5 bg-slate-50 dark:bg-slate-800/70 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-4 h-fit no-print" novalidate>
+            <h3 class="font-black text-lg" data-i18n="reviewFormTitle">✍️ Tulis Ulasan Anda</h3>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="reviewRatingLbl">Beri Rating Pelatihan</label>
+              <div id="starSelector" class="flex items-center gap-2 text-2xl cursor-pointer select-none" role="radiogroup" aria-label="Rating">
+                <button type="button" data-star="1" class="star-btn text-amber-400 hover:scale-110 transition">★</button>
+                <button type="button" data-star="2" class="star-btn text-amber-400 hover:scale-110 transition">★</button>
+                <button type="button" data-star="3" class="star-btn text-amber-400 hover:scale-110 transition">★</button>
+                <button type="button" data-star="4" class="star-btn text-amber-400 hover:scale-110 transition">★</button>
+                <button type="button" data-star="5" class="star-btn text-amber-400 hover:scale-110 transition">★</button>
+                <span id="starValueText" class="text-xs font-extrabold ml-2 text-slate-600 dark:text-slate-300">(5/5)</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1" for="reviewName" data-i18n="reviewNameLbl">Nama Anda *</label>
+              <input id="reviewName" type="text" required placeholder="Nama peserta" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1" for="reviewRole" data-i18n="reviewRoleLbl">Desa / Peran *</label>
+              <input id="reviewRole" type="text" required placeholder="Contoh: Perangkat Desa / UMKM" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1" for="reviewComment" data-i18n="reviewCommentLbl">Kesan & Manfaat yang Dirasakan *</label>
+              <textarea id="reviewComment" rows="3" required placeholder="Ceritakan pengalaman praktik AI & pembuatan konten video desa..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm outline-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-extrabold text-sm shadow transition" data-i18n="reviewSubmitBtn">
+              Kirim Ulasan & Testimoni
+            </button>
+          </form>
+
+          <!-- Right: Testimonials Grid -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-black text-lg" data-i18n="reviewListTitle">💬 Kata Alumni AI Digital Village Academy</h3>
+              <span id="reviewCountBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300">4 Ulasan</span>
+            </div>
+            <div id="reviewsList" class="grid sm:grid-cols-2 gap-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0b1936] text-white border-t border-blue-900/60 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <div class="space-y-1">
+        <div class="font-black text-base tracking-wide text-amber-300">AI Digital Village Academy</div>
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 text-xs sm:text-sm text-blue-200">
+          <a href="https://pelatihanaidankontenvideountukdesa.web.id" target="_blank" rel="noopener" class="hover:text-white underline">
+            🌐 pelatihanaidankontenvideountukdesa.web.id
+          </a>
+          <span>•</span>
+          <a href="https://wa.me/628551236277" target="_blank" rel="noopener" class="text-emerald-300 hover:text-white font-bold underline">
+            💬 WhatsApp: 0855 1236 277
+          </a>
+        </div>
+      </div>
+
+      <div class="text-sm sm:text-base font-extrabold italic text-teal-300">
+        “Bersama AI, Wujudkan Desa Digital yang Mandiri”
+      </div>
+
+      <div class="text-xs text-blue-200 space-y-0.5">
+        <div>Powered by <strong class="text-white">PT Web Digital Marketing</strong></div>
+        <div>© 2026 Latif Safruddin • All Rights Reserved</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. STATE & BILINGUAL DICTIONARY (ID / EN)
+    // =========================================================================
+    let currentLang = localStorage.getItem('adva_lang') || 'id';
+
+    const i18n = {
+      id: {
+        printBtn: 'Print',
+        heroBadge: 'Pusat Pelatihan AI dan Kreativitas Konten Digital Desa',
+        heroTitleMain: 'AI untuk Desa,',
+        heroTitleSub: 'Desa Lebih Maju!',
+        heroDesc: 'Empowering Villages with AI & Digital Skills — Pelatihan praktis berbasis AI dan kreativitas konten digital untuk perangkat desa, pemuda karang taruna, pelaku UMKM, dan pegiat wisata lokal.',
+        pillDuration: '1 hari • 6–8 jam',
+        pillBilingual: 'Indonesia + English',
+        pillPractice: 'Praktik langsung',
+        pillCert: 'Sertifikat berbasis tugas',
+        ctaStart: 'Daftar Sekarang!',
+        ctaModules: 'Lihat 6 Modul Pelatihan',
+        benefitsHeader: 'Manfaat Pelatihan / Benefits',
+        heroBadgeSide: '1 Hari Intensif',
+        ben1: 'Tingkatkan Keterampilan Digital',
+        ben2: 'Promosikan Potensi Desa',
+        ben3: 'Dukung UMKM Desa',
+        ben4: 'Bangun Komunitas Digital',
+        toolsBannerTitle: 'Tools yang Dipraktikkan:',
+        toolsBannerList: 'ChatGPT / Gemini AI, Canva Desain Poster, CapCut Video Vertikal 9:16, & Studio Storyboard Interaktif.',
+        sec1Title: 'Pendaftaran Peserta Pelatihan',
+        sec1Badge: 'Terbuka untuk Desa, UMKM & Umum',
+        regNameLabel: 'Nama Lengkap *',
+        regVillageLabel: 'Asal Desa / Kota / Kabupaten *',
+        regWaLabel: 'Nomor WhatsApp *',
+        regCatLabel: 'Peran / Kategori *',
+        regEmailLabel: 'Email (Opsional)',
+        regSubmitBtn: 'Daftar & Kirim ke WhatsApp (0855 1236 277)',
+        regSaveLocalBtn: 'Simpan Profil Peserta',
+        regPreviewTitle: 'Kartu Konfirmasi Peserta',
+        regEmptyHint: 'Isi formulir di samping untuk membuat kartu peserta otomatis (terhubung langsung ke form Tugas & Sertifikat).',
+        adminContactTitle: '📞 Admin & Fasilitator Pelatihan:',
+        regAutoSyncNote: 'Data nama & desa/kota Anda akan otomatis terisi pada formulir Tugas Akhir & E-Sertifikat secara real-time.',
+        sec2Title: 'Profil Pemateri & Penyelenggara',
+        trainerRoles: 'Penggerak Sosial | Pemerhati Desa | Konsultan AI & Pengembang Digital',
+        bioHeader: '👤 Biodata Singkat',
+        bioNameLbl: 'Nama Lengkap:',
+        bioBirthLbl: 'Tempat, Tgl Lahir:',
+        bioNatLbl: 'Kewarganegaraan:',
+        bioProfLbl: 'Profesi:',
+        bioRoleLbl: 'Jabatan:',
+        bioOrgLbl: 'Organisasi:',
+        bioFieldLbl: 'Bidang Kegiatan:',
+        contactHeader: '📞 Alamat dan Kontak',
+        addrLbl: 'Alamat:',
+        aboutMeHeader: '✒️ Tentang Saya',
+        aboutMeText: 'Latif Safruddin adalah seorang penggerak sosial, pemerhati desa, pengusaha, dan pengembang digital yang peduli terhadap pemberdayaan masyarakat serta pemanfaatan teknologi untuk kemajuan bersama. Melalui PT Web Digital Marketing, kami mengembangkan solusi digital: website, aplikasi (Aplikasi RT Pintar, Data Wargaku), konsultasi AI, digital marketing, dan inovasi untuk UMKM, lembaga, organisasi, dan desa.',
+        skillsHeader: '⭐ Bidang Keahlian dan Aktivitas',
+        skill1: 'Pemberdayaan masyarakat & pengembangan desa',
+        skill2: 'Konsultasi dan implementasi teknologi AI',
+        skill3: 'Pengembangan website & aplikasi digital',
+        skill4: 'Digital marketing & pengembangan UMKM',
+        skill5: 'Content creator dan media digital',
+        skill6: 'Relawan sosial dan kegiatan keagamaan',
+        sec3Title: 'Materi Pelatihan & Laboratorium Praktik',
+        sec3Sub: 'Buka setiap modul, ikuti langkah praktiknya, dan centang progres belajar Anda.',
+        statModules: 'modul inti',
+        statVideo: 'video akhir',
+        statDay: 'pelatihan intensif',
+        progressLabel: 'Progres Belajar Anda',
+        resetBtn: 'Reset Progres',
+        agendaTitle: 'Agenda Pelatihan 1 Hari (7 Jam Efektif)',
+        agendaHint: 'Klik untuk melihat susunan jadwal sesi dari pukul 08.00 – 15.30 WIB',
+        promptLabTitle: '🤖 Laboratorium Prompt AI Desa',
+        promptLabDesc: 'Pilih topik, audiens, dan format konten. Salin prompt terstruktur ini ke ChatGPT atau Gemini.',
+        promptTopicLbl: 'Topik / Potensi Desa',
+        promptAudLbl: 'Target Audiens',
+        promptFmtLbl: 'Format Konten',
+        genPromptBtn: '⚡ Perbarui Prompt',
+        copyPromptBtn: '📋 Salin Prompt',
+        storyLabTitle: '🎬 Studio Storyboard Video 4 Adegan',
+        storyLabDesc: 'Rancang alur video vertikal 9:16 (30–60 detik) sebelum mulai merekam di lapangan.',
+        copyStoryBtn: '📋 Salin Storyboard',
+        printStoryBtn: '🖨️ Cetak / PDF',
+        ethicsTitle: '🛡️ Panduan Penggunaan AI yang Aman & Bertanggung Jawab',
+        doHeader: '✅ Lakukan (Do)',
+        doItem1: 'Verifikasi nama tokoh, tanggal kegiatan, lokasi, angka statistik, dan kontak layanan resmi desa.',
+        doItem2: 'Minta persetujuan warga yang wajahnya direkam; libatkan orang tua/wali jika melibatkan anak-anak.',
+        doItem3: 'Gunakan rekaman asli desa, foto dokumentasi sendiri, atau musik bebas hak cipta (royalty-free).',
+        dontHeader: '🚫 Hindari (Don\'t)',
+        dontItem1: 'Memasukkan NIK, nomor KK, data bansos pribadi, kata sandi, atau dokumen rahasia desa ke AI publik.',
+        dontItem2: 'Mempublikasikan informasi yang belum diperiksa kebenarannya atau bersifat hoaks/sensasional.',
+        dontItem3: 'Menggunakan logo instansi, foto, atau lagu komersial tanpa izin penggunaan resmi.',
+        sec4Title: 'Tugas Akhir: Video Promosi Desa (30–60 Detik)',
+        taskSpecTitle: '📋 5 Syarat & Kriteria Tugas Akhir',
+        taskSpecDesc: 'Buat video pendek promosi potensi desa, produk UMKM, wisata lokal, budaya, atau layanan publik desa secara individu maupun kelompok.',
+        taskReq1: 'Tujuan & Audiens Jelas: Pesan utama mudah dipahami dalam 5 detik pertama.',
+        taskReq2: 'Storyboard Minimal 4 Adegan: Mengikuti alur Pembuka, Potensi, Manfaat, dan Ajakan (CTA).',
+        taskReq3: 'Video Vertikal 9:16 (30–60 Detik): Dilengkapi narasi suara atau subtitle jelas serta caption.',
+        taskReq4: 'Verifikasi Fakta & Izin Aset: Data akurat serta izin warga, gambar, dan musik bebas hak cipta.',
+        taskReq5: 'Kumpulkan Link Video & Naskah: Laporkan kepada fasilitator untuk penilaian kelulusan (min. 70/100).',
+        taskStatusTitle: 'Status Pengumpulan',
+        taskNameLbl: 'Nama Peserta / Ketua Kelompok *',
+        taskTitleLbl: 'Judul Proyek Video Desa *',
+        taskLinkLbl: 'Link Video (Google Drive / YouTube / TikTok) *',
+        taskScriptLbl: 'Ringkasan Naskah *',
+        taskSubmitBtn: 'Kirim Tugas ke WhatsApp (0855 1236 277)',
+        taskLocalBtn: 'Simpan Draft Lokal',
+        sec5Title: 'E-Sertifikat Kelulusan Pelatihan',
+        certReqHeader: '🎓 Syarat Kelulusan Sertifikat',
+        certReq1: 'Skor evaluasi tugas akhir video minimal 70 / 100.',
+        certReq2: 'Seluruh aspek privasi warga, verifikasi fakta, dan izin aset terpenuhi.',
+        certReq3: 'Identitas peserta dan pengumpulan tugas diverifikasi penyelenggara.',
+        certNameLbl: 'Nama Lengkap Tercetak di Sertifikat *',
+        certOriginLbl: 'Asal Desa / Kota / Kabupaten *',
+        certDateLbl: 'Kota & Tanggal Penerbitan',
+        downloadCertBtn: 'Unduh Sertifikat PNG',
+        certPreviewLabel: 'Pratinjau Langsung E-Sertifikat (1600 × 1130 px)',
+        sec6Title: 'Ulasan & Testimoni Peserta',
+        reviewFormTitle: '✍️ Tulis Ulasan Anda',
+        reviewRatingLbl: 'Beri Rating Pelatihan',
+        reviewNameLbl: 'Nama Anda *',
+        reviewRoleLbl: 'Desa / Peran *',
+        reviewCommentLbl: 'Kesan & Manfaat yang Dirasakan *',
+        reviewSubmitBtn: 'Kirim Ulasan & Testimoni',
+        reviewListTitle: '💬 Kata Alumni AI Digital Village Academy'
+      },
+      en: {
+        printBtn: 'Print',
+        heroBadge: 'AI Training & Village Digital Content Creativity Center',
+        heroTitleMain: 'AI for the Village,',
+        heroTitleSub: 'A More Advanced Village!',
+        heroDesc: 'Empowering Villages with AI & Digital Skills — Hands-on AI and digital content training for village officials, youth groups, local MSMEs, and community tourism champions.',
+        pillDuration: '1 day • 6–8 hours',
+        pillBilingual: 'Indonesian + English',
+        pillPractice: 'Hands-on practice',
+        pillCert: 'Project-based certificate',
+        ctaStart: 'Register Now!',
+        ctaModules: 'Explore 6 Training Modules',
+        benefitsHeader: 'Training Benefits / Manfaat Pelatihan',
+        heroBadgeSide: '1 Intensive Day',
+        ben1: 'Upgrade Digital Skills',
+        ben2: 'Promote Village Potential',
+        ben3: 'Empower Village MSMEs',
+        ben4: 'Build Digital Communities',
+        toolsBannerTitle: 'Tools Practiced:',
+        toolsBannerList: 'ChatGPT / Gemini AI, Canva Poster Design, CapCut 9:16 Vertical Video, & Interactive Storyboard Studio.',
+        sec1Title: 'Participant Registration',
+        sec1Badge: 'Open for Villages, MSMEs & Public',
+        regNameLabel: 'Full Name *',
+        regVillageLabel: 'Village / City / Regency *',
+        regWaLabel: 'WhatsApp Number *',
+        regCatLabel: 'Role / Category *',
+        regEmailLabel: 'Email (Optional)',
+        regSubmitBtn: 'Register & Send to WhatsApp (0855 1236 277)',
+        regSaveLocalBtn: 'Save Participant Profile',
+        regPreviewTitle: 'Participant Confirmation Card',
+        regEmptyHint: 'Fill out the form to generate your participant card (automatically synced with Final Project & E-Certificate).',
+        adminContactTitle: '📞 Training Admin & Facilitator:',
+        regAutoSyncNote: 'Your full name & Village/City automatically populate the Final Project & E-Certificate in real time.',
+        sec2Title: 'Trainer & Organizer Profile',
+        trainerRoles: 'Social Activist | Village Advocate | AI Consultant & Digital Developer',
+        bioHeader: '👤 Short Biography',
+        bioNameLbl: 'Full Name:',
+        bioBirthLbl: 'Place & Date of Birth:',
+        bioNatLbl: 'Nationality:',
+        bioProfLbl: 'Profession:',
+        bioRoleLbl: 'Position:',
+        bioOrgLbl: 'Organization:',
+        bioFieldLbl: 'Focus Areas:',
+        contactHeader: '📞 Address & Contact',
+        addrLbl: 'Address:',
+        aboutMeHeader: '✒️ About Me',
+        aboutMeText: 'Latif Safruddin is a social activist, village advocate, entrepreneur, and digital developer dedicated to community empowerment and technology for shared progress. Through PT Web Digital Marketing, we build digital solutions: websites, applications (Aplikasi RT Pintar, Data Wargaku), AI consulting, digital marketing, and innovation for MSMEs, institutions, and villages.',
+        skillsHeader: '⭐ Areas of Expertise & Activities',
+        skill1: 'Community empowerment & village development',
+        skill2: 'AI technology consulting & implementation',
+        skill3: 'Website & digital application development',
+        skill4: 'Digital marketing & MSME growth',
+        skill5: 'Content creation & digital media',
+        skill6: 'Social volunteering & community initiatives',
+        sec3Title: 'Training Modules & Practice Labs',
+        sec3Sub: 'Expand each module, follow the hands-on steps, and check off your learning progress.',
+        statModules: 'core modules',
+        statVideo: 'final video',
+        statDay: 'intensive training',
+        progressLabel: 'Your Learning Progress',
+        resetBtn: 'Reset Progress',
+        agendaTitle: 'One-Day Training Agenda (7 Effective Hours)',
+        agendaHint: 'Click to view the session schedule from 08:00 – 15:30 WIB',
+        promptLabTitle: '🤖 Village AI Prompt Lab',
+        promptLabDesc: 'Choose a topic, audience, and format. Copy this structured prompt into ChatGPT or Gemini.',
+        promptTopicLbl: 'Village Topic / Potential',
+        promptAudLbl: 'Target Audience',
+        promptFmtLbl: 'Content Format',
+        genPromptBtn: '⚡ Refresh Prompt',
+        copyPromptBtn: '📋 Copy Prompt',
+        storyLabTitle: '🎬 4-Scene Video Storyboard Studio',
+        storyLabDesc: 'Plan your 9:16 vertical video (30–60 seconds) before filming in the field.',
+        copyStoryBtn: '📋 Copy Storyboard',
+        printStoryBtn: '🖨️ Print / PDF',
+        ethicsTitle: '🛡️ Safe & Responsible AI Guidelines',
+        doHeader: '✅ Do',
+        doItem1: 'Verify names, dates, locations, figures, and official village service contacts.',
+        doItem2: 'Obtain consent from identifiable residents; involve guardians when featuring children.',
+        doItem3: 'Use original village footage, self-taken photos, or royalty-free licensed music.',
+        dontHeader: '🚫 Don\'t',
+        dontItem1: 'Enter national IDs (NIK), family cards, private welfare data, or passwords into public AI.',
+        dontItem2: 'Publish unverified claims or sensationalized misinformation.',
+        dontItem3: 'Use institutional logos, photos, or commercial songs without usage rights.',
+        sec4Title: 'Final Project: Village Promotion Video (30–60 Sec)',
+        taskSpecTitle: '📋 5 Final Project Requirements',
+        taskSpecDesc: 'Create a short promotional video highlighting village potential, MSMEs, local tourism, culture, or public services individually or in a team.',
+        taskReq1: 'Clear Objective & Audience: Core message captured in the first 5 seconds.',
+        taskReq2: 'Minimum 4-Scene Storyboard: Follow Hook, Potential, Benefit, and Call-to-Action (CTA).',
+        taskReq3: 'Vertical 9:16 Video (30–60 Sec): With clear voiceover or subtitles and social caption.',
+        taskReq4: 'Fact Verification & Asset Permissions: Accurate info plus consent and copyright-safe audio/visuals.',
+        taskReq5: 'Submit Video Link & Script: Send to the facilitator for grading (minimum 70/100 score).',
+        taskStatusTitle: 'Submission Status',
+        taskNameLbl: 'Participant / Team Leader Name *',
+        taskTitleLbl: 'Village Video Project Title *',
+        taskLinkLbl: 'Video Link (Google Drive / YouTube / TikTok) *',
+        taskScriptLbl: 'Script Summary *',
+        taskSubmitBtn: 'Send Project to WhatsApp (0855 1236 277)',
+        taskLocalBtn: 'Save Local Draft',
+        sec5Title: 'Official Training E-Certificate',
+        certReqHeader: '🎓 Certificate Graduation Requirements',
+        certReq1: 'Final video project evaluation score of at least 70 / 100.',
+        certReq2: 'All resident privacy, fact-checking, and asset permission rules met.',
+        certReq3: 'Participant identity and project submission verified by the organizer.',
+        certNameLbl: 'Full Name Printed on Certificate *',
+        certOriginLbl: 'Village / City / Regency *',
+        certDateLbl: 'Issue City & Date',
+        downloadCertBtn: 'Download PNG Certificate',
+        certPreviewLabel: 'Live E-Certificate Preview (1600 × 1130 px)',
+        sec6Title: 'Participant Reviews & Testimonials',
+        reviewFormTitle: '✍️ Write Your Review',
+        reviewRatingLbl: 'Rate This Training',
+        reviewNameLbl: 'Your Name *',
+        reviewRoleLbl: 'Village / Role *',
+        reviewCommentLbl: 'Experience & Key Takeaways *',
+        reviewSubmitBtn: 'Submit Review & Testimonial',
+        reviewListTitle: '💬 Voices from AI Digital Village Academy Alumni'
+      }
+    };
+
+    const agendaData = [
+      ['08.00–08.30', 'Pembukaan, tujuan & pemetaan kebutuhan desa', 'Opening, goals & village needs mapping'],
+      ['08.30–09.15', 'Modul 1: Mengenal AI untuk Desa & keamanan data', 'Module 1: AI for Our Village & data safety'],
+      ['09.15–10.15', 'Modul 2: Membuat Konten & Prompting AI efektif', 'Module 2: Create Content with AI & prompting'],
+      ['10.15–10.30', 'Istirahat & diskusi ringan', 'Coffee break & networking'],
+      ['10.30–11.30', 'Modul 3: Membuat Poster & Desain Visual Desa', 'Module 3: Poster & Visual Design'],
+      ['11.30–12.15', 'Modul 4: Storyboard & Produksi Video Promosi', 'Module 4: Video Creation & Storyboarding'],
+      ['12.15–13.00', 'Ishoma (Istirahat, Sholat, Makan Siang)', 'Lunch break'],
+      ['13.00–14.30', 'Modul 5: Digitalisasi Informasi & Editing 9:16', 'Module 5: Digital Village Info & 9:16 Editing'],
+      ['14.30–15.00', 'Modul 6: Proyek Akhir Video Promosi & Etika', 'Module 6: Final Project & Publishing Ethics'],
+      ['15.00–15.30', 'Presentasi karya, pengumpulan tugas & penutup', 'Project showcase, submission & closing']
+    ];
+
+    const modulesData = [
+      {
+        num: 1,
+        title: ['Mengenal AI untuk Desa', 'AI for Our Village'],
+        desc: ['Memahami cara kerja AI generatif untuk membantu pelayanan, administrasi, dan promosi potensi desa secara aman.', 'Understanding how generative AI assists village services, administration, and promotion safely.'],
+        steps: [
+          ['Identifikasi 3 kebutuhan informasi atau promosi di desa Anda.', 'Identify 3 information or promotion needs in your village.'],
+          ['Pilih 1 tugas yang aman dibantu AI tanpa membocorkan data pribadi warga.', 'Select 1 safe task for AI assistance without exposing private citizen data.'],
+          ['Tandai fakta wajib verifikasi sebelum dipublikasikan.', 'Flag facts requiring verification before publishing.']
+        ],
+        output: ['Daftar 3 ide pemanfaatan AI desa beserta daftar cek verifikasinya.', 'A list of 3 village AI use-cases with a verification checklist.']
+      },
+      {
+        num: 2,
+        title: ['Membuat Konten dengan AI', 'Create Content with AI'],
+        desc: ['Teknik menyusun prompt (Peran, Tugas, Audiens, Konteks, Format, Batasan) untuk menghasilkan artikel & naskah.', 'Prompt engineering techniques (Role, Task, Audience, Context, Format, Constraints) for articles & scripts.'],
+        steps: [
+          ['Tentukan topik nyata: produk UMKM, wisata desa, atau agenda kegiatan.', 'Pick a real topic: MSME product, village tourism, or community event.'],
+          ['Gunakan Laboratorium Prompt AI di bawah untuk menghasilkan draf.', 'Use the AI Prompt Lab below to generate a structured draft.'],
+          ['Sunting bahasa agar natural, ramah, dan sesuai data resmi desa.', 'Refine the tone to be natural, welcoming, and aligned with official data.']
+        ],
+        output: ['Satu naskah promosi 100–150 kata yang siap direkam atau diposting.', 'One reviewed 100–150 word promotional copy ready for posting.']
+      },
+      {
+        num: 3,
+        title: ['Membuat Poster & Desain', 'Poster & Design'],
+        desc: ['Merancang poster digital pengumuman desa, katalog UMKM, dan banner acara yang rapi dan menarik.', 'Designing clean, eye-catching village announcement posters, MSME catalogs, and event banners.'],
+        steps: [
+          ['Siapkan judul utama yang singkat, tanggal, lokasi, dan kontak resmi.', 'Prepare a concise headline, date, location, and official contact.'],
+          ['Gunakan Canva dengan komposisi warna kontras & logo desa/UMKM.', 'Use Canva with high-contrast colors & village/MSME logos.'],
+          ['Periksa ulang ejaan dan kejelasan informasi sebelum diekspor.', 'Double-check spelling and clarity before exporting.']
+        ],
+        output: ['Satu poster promosi digital resolusi tinggi siap publikasi.', 'One high-resolution digital promotional poster ready to publish.']
+      },
+      {
+        num: 4,
+        title: ['Membuat Video Promosi', 'Video Creation'],
+        desc: ['Teknik perekaman video vertikal 9:16 menggunakan ponsel, pencahayaan alami, dan penyusunan 4 adegan.', 'Filming 9:16 vertical videos with a smartphone, natural lighting, and 4-scene storytelling.'],
+        steps: [
+          ['Susun 4 adegan di Studio Storyboard (Pembuka, Potensi, Manfaat, Ajakan).', 'Draft 4 scenes in the Storyboard Studio (Hook, Potential, Benefit, CTA).'],
+          ['Rekam 5–8 klip video pendek dengan posisi ponsel stabil.', 'Record 5–8 short video clips holding the phone steady.'],
+          ['Edit di CapCut: tambahkan teks judul, subtitle otomatis, dan musik berizin.', 'Edit in CapCut: add title text, auto-captions, and licensed music.']
+        ],
+        output: ['Video promosi vertikal 9:16 berdurasi 30–60 detik (format MP4).', 'A 30–60 second vertical 9:16 promotional video (MP4 format).']
+      },
+      {
+        num: 5,
+        title: ['Digitalisasi Informasi Desa', 'Digital Village Info'],
+        desc: ['Mengoptimalkan website desa, Google Maps potensi lokal, dan kanal media sosial agar mudah ditemukan.', 'Optimizing village websites, Google Maps local listings, and social channels for discoverability.'],
+        steps: [
+          ['Audit informasi profil desa, lokasi UMKM, dan kontak layanan di internet.', 'Audit village profile info, MSME locations, and service contacts online.'],
+          ['Siapkan caption SEO lokal dengan kata kunci nama desa & kecamatan.', 'Prepare local SEO captions featuring village & district keywords.'],
+          ['Jadwalkan publikasi rutin mingguan untuk konten berita & potensi desa.', 'Schedule weekly publications for village news & local highlights.']
+        ],
+        output: ['Paket publikasi digital lengkap (teks, visual, dan jadwal tayang).', 'A complete digital publishing kit (copy, visuals, and posting schedule).']
+      },
+      {
+        num: 6,
+        title: ['Proyek Akhir: Video Promosi Desa', 'Final Project'],
+        desc: ['Finalisasi karya video promosi desa 30–60 detik, pengecekan etika publikasi, dan pengumpulan tugas.', 'Finalizing the 30–60s village promo video, ethics checklist, and project submission.'],
+        steps: [
+          ['Lakukan pengecekan fakta, izin warga yang tampil, serta hak cipta audio.', 'Verify all facts, participant consent, and audio copyright compliance.'],
+          ['Unggah video ke Google Drive / YouTube Shorts / TikTok / Reels.', 'Upload the video to Google Drive / YouTube Shorts / TikTok / Reels.'],
+          ['Kirim link tugas pada menu TUGAS untuk mendapatkan E-Sertifikat.', 'Submit your project link in the TUGAS tab to earn your E-Certificate.']
+        ],
+        output: ['Link video final & naskah terkumpul kepada fasilitator.', 'Submitted final video link & script to the facilitator.']
+      }
+    ];
+
+    const defaultReviews = [
+      {
+        name: 'Ahmad Fauzi',
+        role: 'Sekretaris Desa Sumberejo',
+        rating: 5,
+        comment: 'Pelatihan yang sangat membuka wawasan perangkat desa! Sekarang membuat berita kegiatan dan video profil potensi desa jauh lebih cepat dengan bantuan AI.',
+        date: 'Desember 2026'
+      },
+      {
+        name: 'Siti Nurhaliza',
+        role: 'Ketua UMKM Batik & Kopi Desa',
+        rating: 5,
+        comment: 'Laboratorium Prompt AI dan Studio Storyboard-nya langsung bisa dipraktikkan pakai HP. Video promosi produk UMKM kami langsung meningkat penontonnya!',
+        date: 'Desember 2026'
+      },
+      {
+        name: 'Rizky Pratama',
+        role: 'Ketua Karang Taruna Tunas Karya',
+        rating: 5,
+        comment: 'Materi dari Pak Latif Safruddin sangat membumi dan mudah diikuti pemula. Pemuda desa jadi semangat membuat konten wisata lokal yang positif.',
+        date: 'November 2026'
+      },
+      {
+        name: 'Dewi Anggraini',
+        role: 'Penggerak Pokdarwis Desa Wisata',
+        rating: 4,
+        comment: 'Panduan etika AI dan verifikasi faktanya sangat penting bagi kami di desa agar konten publikasi tetap akurat dan bertanggung jawab.',
+        date: 'November 2026'
+      }
+    ];
+
+    // =========================================================================
+    // 2. THEME, LANGUAGE, TOAST & CLIPBOARD HELPERS
+    // =========================================================================
+    function initTheme() {
+      const savedTheme = localStorage.getItem('adva_theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+      document.documentElement.classList.toggle('dark', isDark);
+      updateThemeUI(isDark);
+    }
+
+    function updateThemeUI(isDark) {
+      document.getElementById('themeIcon').textContent = isDark ? '☀️' : '🌙';
+      document.getElementById('themeLabel').textContent = isDark ? 'Light' : 'Dark';
+    }
+
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      const isDark = !document.documentElement.classList.contains('dark');
+      document.documentElement.classList.toggle('dark', isDark);
+      localStorage.setItem('adva_theme', isDark ? 'dark' : 'light');
+      updateThemeUI(isDark);
+    });
+
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      const colors = type === 'error'
+        ? 'bg-rose-600 text-white border-rose-500'
+        : type === 'info'
+          ? 'bg-blue-700 text-white border-blue-500'
+          : 'bg-emerald-600 text-white border-emerald-500';
+      toast.className = `pointer-events-auto px-4 py-3 rounded-2xl shadow-xl border text-xs sm:text-sm font-bold flex items-center gap-2.5 transform transition-all duration-300 translate-y-2 opacity-0 ${colors}`;
+      toast.innerHTML = `<span>${type === 'error' ? '⚠️' : '✅'}</span><span>${escapeHtml(message)}</span>`;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    function copyTextSafe(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(() => showToast(successMsg));
+        }
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+
+    function applyLanguage() {
+      document.documentElement.lang = currentLang;
+      document.getElementById('langLabel').textContent = currentLang === 'id' ? 'ID / EN' : 'EN / ID';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang] && i18n[currentLang][key]) {
+          el.textContent = i18n[currentLang][key];
+        }
+      });
+
+      renderAgenda();
+      renderModules();
+      renderStoryboardFields();
+      generatePrompt();
+      renderReviews();
+      drawCertificate();
+    }
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      currentLang = currentLang === 'id' ? 'en' : 'id';
+      localStorage.setItem('adva_lang', currentLang);
+      applyLanguage();
+      showToast(currentLang === 'id' ? 'Bahasa diubah ke Indonesia' : 'Language switched to English', 'info');
+    });
+
+    // =========================================================================
+    // 3. SECTION 1: REGISTRATION & REAL-TIME AUTO-SYNC TO CERTIFICATE
+    // =========================================================================
+    function extractCityOrVillageLabel(rawLocation) {
+      if (!rawLocation) return 'Yogyakarta';
+      const cleaned = rawLocation.trim();
+      if (!cleaned) return 'Yogyakarta';
+      const parts = cleaned.split(',').map(p => p.trim()).filter(Boolean);
+      return parts.length > 1 ? parts[parts.length - 1] : parts[0];
+    }
+
+    function computeCertificateId(name, village) {
+      const seed = `${name || 'ADVA'}-${village || 'W3'}`.toUpperCase();
+      let hash = 0;
+      for (let i = 0; i < seed.length; i++) {
+        hash = ((hash << 5) - hash) + seed.charCodeAt(i);
+        hash |= 0;
+      }
+      const code = Math.abs(hash).toString(36).toUpperCase().padStart(5, '0').slice(0, 5);
+      return `ADVA-2026-${code}`;
+    }
+
+    function loadParticipantData() {
+      // Formulir pendaftaran selalu dimulai dalam keadaan kosong agar siap diisi peserta baru
+      clearRegistrationFormUI(false);
+    }
+
+    function clearRegistrationFormUI(clearStorage = false) {
+      if (clearStorage) {
+        localStorage.removeItem('adva_participant');
+      }
+      document.getElementById('regName').value = '';
+      document.getElementById('regVillage').value = '';
+      document.getElementById('regWa').value = '';
+      document.getElementById('regEmail').value = '';
+      document.getElementById('regCategory').selectedIndex = 0;
+
+      const badge = document.getElementById('regStatusBadge');
+      const box = document.getElementById('regConfirmationBox');
+      badge.textContent = currentLang === 'id' ? 'Belum Terdaftar' : 'Not Registered';
+      badge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300';
+      box.innerHTML = `<p class="text-slate-500 dark:text-slate-400 text-xs">${i18n[currentLang].regEmptyHint}</p>`;
+
+      if (clearStorage) {
+        const certNameEl = document.getElementById('certNameInput');
+        const certOriginEl = document.getElementById('certOriginInput');
+        const certDateEl = document.getElementById('certDateInput');
+        certNameEl.value = '';
+        certOriginEl.value = '';
+        certNameEl.dataset.manualEdit = '';
+        certOriginEl.dataset.manualEdit = '';
+        certDateEl.dataset.manualEdit = '';
+        certDateEl.value = currentLang === 'id' ? 'Yogyakarta, 13 Desember 2026' : 'Yogyakarta, December 13, 2026';
+        drawCertificate();
+      }
+    }
+
+    // Admin Modal Controls for Clearing Registration
+    const adminModal = document.getElementById('adminResetModal');
+    const adminPinInput = document.getElementById('adminPinInput');
+
+    function closeAdminModal() {
+      adminModal.classList.add('hidden');
+      adminModal.classList.remove('flex');
+      adminPinInput.value = '';
+    }
+
+    document.getElementById('openAdminResetModalBtn').addEventListener('click', () => {
+      adminModal.classList.remove('hidden');
+      adminModal.classList.add('flex');
+      setTimeout(() => adminPinInput.focus(), 50);
+    });
+
+    document.getElementById('closeAdminModalBtn').addEventListener('click', closeAdminModal);
+    document.getElementById('cancelAdminModalBtn').addEventListener('click', closeAdminModal);
+
+    document.getElementById('confirmAdminClearBtn').addEventListener('click', () => {
+      const pin = adminPinInput.value.trim();
+      if (pin === '123627' || pin === '08551236277') {
+        clearRegistrationFormUI(true);
+        closeAdminModal();
+        showToast(currentLang === 'id' ? 'Data pendaftaran berhasil dikosongkan oleh Admin.' : 'Registration data cleared by Admin.');
+      } else {
+        showToast(currentLang === 'id' ? 'PIN Admin salah! Akses ditolak.' : 'Invalid Admin PIN! Access denied.', 'error');
+        adminPinInput.focus();
+      }
+    });
+
+    adminPinInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        document.getElementById('confirmAdminClearBtn').click();
+      }
+    });
+
+    function syncParticipantAcrossSections(data, forceOverwrite = false) {
+      if (!data) return;
+      const taskNameEl = document.getElementById('taskParticipantName');
+      const certNameEl = document.getElementById('certNameInput');
+      const certOriginEl = document.getElementById('certOriginInput');
+      const certDateEl = document.getElementById('certDateInput');
+      const revNameEl = document.getElementById('reviewName');
+      const revRoleEl = document.getElementById('reviewRole');
+
+      if (data.name) {
+        if (forceOverwrite || !taskNameEl.value.trim()) taskNameEl.value = data.name;
+        if (forceOverwrite || !certNameEl.dataset.manualEdit) certNameEl.value = data.name;
+        if (forceOverwrite || !revNameEl.value.trim()) revNameEl.value = data.name;
+      }
+
+      if (data.village) {
+        if (forceOverwrite || !certOriginEl.dataset.manualEdit) certOriginEl.value = data.village;
+        if (forceOverwrite || !revRoleEl.value.trim()) {
+          revRoleEl.value = data.category ? `${data.category} • ${data.village}` : data.village;
+        }
+        if (forceOverwrite || !certDateEl.dataset.manualEdit) {
+          const autoCity = extractCityOrVillageLabel(data.village);
+          const dateSuffix = currentLang === 'id' ? '13 Desember 2026' : 'December 13, 2026';
+          certDateEl.value = `${autoCity}, ${dateSuffix}`;
+        }
+      }
+
+      drawCertificate();
+    }
+
+    ['regName', 'regVillage', 'regWa', 'regEmail', 'regCategory'].forEach(fieldId => {
+      const el = document.getElementById(fieldId);
+      const evt = el.tagName === 'SELECT' ? 'change' : 'input';
+      el.addEventListener(evt, () => {
+        const current = getRegFormValues();
+        if (current.name || current.village) {
+          updateRegistrationCard(current);
+          syncParticipantAcrossSections(current, false);
+        }
+      });
+    });
+
+    document.getElementById('certNameInput').addEventListener('input', (e) => {
+      e.target.dataset.manualEdit = e.target.value.trim() ? '1' : '';
+      drawCertificate();
+    });
+    document.getElementById('certOriginInput').addEventListener('input', (e) => {
+      e.target.dataset.manualEdit = e.target.value.trim() ? '1' : '';
+      drawCertificate();
+    });
+    document.getElementById('certDateInput').addEventListener('input', (e) => {
+      e.target.dataset.manualEdit = e.target.value.trim() ? '1' : '';
+      drawCertificate();
+    });
+
+    function updateRegistrationCard(data) {
+      const badge = document.getElementById('regStatusBadge');
+      const box = document.getElementById('regConfirmationBox');
+      badge.textContent = currentLang === 'id' ? 'Terdaftar ✓' : 'Registered ✓';
+      badge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300';
+
+      box.innerHTML = `
+        <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
+          <span class="font-black text-base text-blue-700 dark:text-blue-300">${escapeHtml(data.name)}</span>
+          <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">${escapeHtml(data.category)}</span>
+        </div>
+        <div class="text-xs space-y-1 text-slate-600 dark:text-slate-300">
+          <div>🏘️ <strong>Desa / Kota:</strong> ${escapeHtml(data.village)}</div>
+          <div>📱 <strong>WhatsApp:</strong> ${escapeHtml(data.wa)}</div>
+          ${data.email ? `<div>✉️ <strong>Email:</strong> ${escapeHtml(data.email)}</div>` : ''}
+        </div>
+      `;
+    }
+
+    function getRegFormValues() {
+      return {
+        name: document.getElementById('regName').value.trim(),
+        village: document.getElementById('regVillage').value.trim(),
+        wa: document.getElementById('regWa').value.trim(),
+        email: document.getElementById('regEmail').value.trim(),
+        category: document.getElementById('regCategory').value
+      };
+    }
+
+    function validateReg(data) {
+      if (!data.name || !data.village || !data.wa) {
+        showToast(currentLang === 'id' ? 'Mohon isi Nama Lengkap, Asal Desa/Kota, dan Nomor WhatsApp.' : 'Please enter Full Name, Village/City, and WhatsApp Number.', 'error');
+        return false;
+      }
+      if (data.email && !data.email.includes('@')) {
+        showToast(currentLang === 'id' ? 'Format email tidak valid.' : 'Invalid email format.', 'error');
+        return false;
+      }
+      return true;
+    }
+
+    document.getElementById('regSaveOnlyBtn').addEventListener('click', () => {
+      const data = getRegFormValues();
+      if (!validateReg(data)) return;
+      localStorage.setItem('adva_participant', JSON.stringify(data));
+      updateRegistrationCard(data);
+      syncParticipantAcrossSections(data, true);
+      showToast(currentLang === 'id' ? 'Profil peserta disimpan & otomatis terisi di Sertifikat!' : 'Participant profile saved & synced to Certificate!');
+    });
+
+    document.getElementById('regForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = getRegFormValues();
+      if (!validateReg(data)) return;
+
+      localStorage.setItem('adva_participant', JSON.stringify(data));
+      updateRegistrationCard(data);
+      syncParticipantAcrossSections(data, true);
+
+      const message = `Halo Admin *AI Digital Village Academy*,\nSaya ingin mendaftar pelatihan:\n\n` +
+        `• *Nama Lengkap:* ${data.name}\n` +
+        `• *Asal Desa/Kota:* ${data.village}\n` +
+        `• *No. WhatsApp:* ${data.wa}\n` +
+        `• *Peran/Kategori:* ${data.category}\n` +
+        (data.email ? `• *Email:* ${data.email}\n` : '') +
+        `\nTerima kasih!`;
+
+      const waUrl = `https://wa.me/628551236277?text=${encodeURIComponent(message)}`;
+      showToast(currentLang === 'id' ? 'Data tersimpan & terisi ke Sertifikat! Membuka WhatsApp Admin...' : 'Saved & synced to Certificate! Opening Admin WhatsApp...');
+      window.open(waUrl, '_blank', 'noopener');
+    });
+
+    // =========================================================================
+    // 4. SECTION 3: AGENDA, 6 MODULES, PROMPT LAB & STORYBOARD
+    // =========================================================================
+    function renderAgenda() {
+      const panel = document.getElementById('agendaPanel');
+      panel.innerHTML = agendaData.map(item => `
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 flex items-center gap-3 text-xs sm:text-sm">
+          <span class="px-2.5 py-1 rounded-lg bg-blue-600 text-white font-extrabold shrink-0 text-xs">${item[0]}</span>
+          <span class="font-medium">${currentLang === 'id' ? item[1] : item[2]}</span>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('agendaToggleBtn').addEventListener('click', () => {
+      const panel = document.getElementById('agendaPanel');
+      const chev = document.getElementById('agendaChevron');
+      const isHidden = panel.classList.toggle('hidden');
+      chev.textContent = isHidden ? '▼' : '▲';
+    });
+
+    function getSavedModuleProgress() {
+      try {
+        return JSON.parse(localStorage.getItem('adva_modules_progress') || '[false,false,false,false,false,false]');
+      } catch (e) {
+        return [false, false, false, false, false, false];
+      }
+    }
+
+    function renderModules() {
+      const progress = getSavedModuleProgress();
+      const container = document.getElementById('modulesContainer');
+
+      container.innerHTML = modulesData.map((m, idx) => {
+        const isChecked = !!progress[idx];
+        const title = currentLang === 'id' ? m.title[0] : m.title[1];
+        const subTitle = currentLang === 'id' ? m.title[1] : m.title[0];
+        const desc = currentLang === 'id' ? m.desc[0] : m.desc[1];
+        const stepsTitle = currentLang === 'id' ? 'Langkah Praktik:' : 'Practice Steps:';
+        const outTitle = currentLang === 'id' ? 'Output yang Dihasilkan:' : 'Expected Output:';
+        const checkLabel = currentLang === 'id' ? 'Tandai modul ini selesai dipelajari' : 'Mark this module as completed';
+
+        return `
+          <div class="rounded-2xl border ${isChecked ? 'border-teal-400 dark:border-teal-700 bg-teal-50/30 dark:bg-teal-950/20' : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40'} overflow-hidden transition">
+            <button type="button" onclick="toggleModuleCard(${idx})" class="w-full p-4 sm:p-5 text-left flex items-start justify-between gap-3 hover:bg-slate-100/70 dark:hover:bg-slate-800/80 transition">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl ${isChecked ? 'bg-teal-600 text-white' : 'bg-amber-400 text-slate-950'} font-black text-base flex items-center justify-center shrink-0 shadow-sm">
+                  ${isChecked ? '✓' : m.num}
+                </div>
+                <div>
+                  <h3 class="font-black text-base text-slate-900 dark:text-white leading-snug">${title}</h3>
+                  <div class="text-xs font-semibold italic text-teal-600 dark:text-teal-400">${subTitle}</div>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">${desc}</p>
+                </div>
+              </div>
+              <span id="modIcon_${idx}" class="text-lg font-black text-slate-400 shrink-0">+</span>
+            </button>
+
+            <div id="modBody_${idx}" class="hidden px-5 pb-5 pt-2 border-t border-slate-200/80 dark:border-slate-700/80 space-y-3 text-xs sm:text-sm">
+              <div>
+                <div class="font-extrabold text-blue-700 dark:text-blue-300 mb-1">${stepsTitle}</div>
+                <ol class="list-decimal pl-5 space-y-1 text-slate-700 dark:text-slate-300">
+                  ${m.steps.map(s => `<li>${currentLang === 'id' ? s[0] : s[1]}</li>`).join('')}
+                </ol>
+              </div>
+              <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                <span class="font-extrabold text-teal-600 dark:text-teal-400">${outTitle}</span>
+                <span class="text-slate-700 dark:text-slate-200"> ${currentLang === 'id' ? m.output[0] : m.output[1]}</span>
+              </div>
+              <label class="flex items-center gap-2.5 pt-1 cursor-pointer select-none font-bold text-slate-800 dark:text-slate-200">
+                <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleModuleProgress(${idx}, this.checked)" class="w-4 h-4 rounded accent-teal-600" />
+                <span>${checkLabel}</span>
+              </label>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      updateProgressUI();
+    }
+
+    window.toggleModuleCard = function(idx) {
+      const body = document.getElementById(`modBody_${idx}`);
+      const icon = document.getElementById(`modIcon_${idx}`);
+      const isHidden = body.classList.toggle('hidden');
+      icon.textContent = isHidden ? '+' : '−';
+    };
+
+    window.toggleModuleProgress = function(idx, checked) {
+      const progress = getSavedModuleProgress();
+      progress[idx] = checked;
+      localStorage.setItem('adva_modules_progress', JSON.stringify(progress));
+      renderModules();
+      document.getElementById(`modBody_${idx}`).classList.remove('hidden');
+      document.getElementById(`modIcon_${idx}`).textContent = '−';
+      if (checked) {
+        showToast(currentLang === 'id' ? `Modul ${idx + 1} ditandai selesai!` : `Module ${idx + 1} marked complete!`);
+      }
+    };
+
+    function updateProgressUI() {
+      const progress = getSavedModuleProgress();
+      const done = progress.filter(Boolean).length;
+      const pct = Math.round((done / modulesData.length) * 100);
+      document.getElementById('progressBarFill').style.width = `${pct}%`;
+      document.getElementById('progressPercentText').textContent = `${pct}%`;
+      document.getElementById('progressCountText').textContent = currentLang === 'id'
+        ? `${done} / ${modulesData.length} modul selesai`
+        : `${done} / ${modulesData.length} modules completed`;
+    }
+
+    document.getElementById('resetProgressBtn').addEventListener('click', () => {
+      localStorage.removeItem('adva_modules_progress');
+      renderModules();
+      showToast(currentLang === 'id' ? 'Progres belajar telah diatur ulang.' : 'Learning progress has been reset.', 'info');
+    });
+
+    // Prompt Lab
+    function generatePrompt() {
+      const topic = document.getElementById('promptTopic').value.trim() || (currentLang === 'id' ? '[Potensi UMKM / Wisata Desa Anda]' : '[Your Village Tourism / MSME Potential]');
+      const audience = document.getElementById('promptAudience').value;
+      const format = document.getElementById('promptFormat').value;
+
+      const text = currentLang === 'id'
+        ? `Bertindaklah sebagai ahli komunikasi digital dan kreator konten desa.\n` +
+          `TUGAS: Buatkan ${format} tentang "${topic}".\n` +
+          `TARGET AUDIENS: ${audience}.\n` +
+          `GAYA BAHASA: Hangat, jujur, menarik, mudah dipahami, dan membanggakan potensi lokal desa.\n` +
+          `STRUKTUR: 1) Kalimat pembuka pemikat perhatian (hook), 2) Keunggulan utama & manfaat, 3) Ajakan bertindak (Call to Action) yang jelas.\n` +
+          `BATASAN: Jangan mengarang angka atau fakta. Tandai detail lokasi/harga/kontak yang belum diisi dengan [PERLU DIVERIFIKASI].`
+        : `Act as a village digital communications specialist and content creator.\n` +
+          `TASK: Create a ${format} about "${topic}".\n` +
+          `TARGET AUDIENCE: ${audience}.\n` +
+          `TONE: Warm, authentic, engaging, clear, and proud of local village heritage.\n` +
+          `STRUCTURE: 1) Attention-grabbing hook, 2) Key strengths & community benefits, 3) Clear Call to Action.\n` +
+          `CONSTRAINTS: Do not fabricate facts or statistics. Mark missing dates/prices/contacts as [NEEDS VERIFICATION].`;
+
+      document.getElementById('promptResultBox').textContent = text;
+    }
+
+    document.getElementById('promptTopic').addEventListener('input', generatePrompt);
+    document.getElementById('promptAudience').addEventListener('change', generatePrompt);
+    document.getElementById('promptFormat').addEventListener('change', generatePrompt);
+    document.getElementById('generatePromptBtn').addEventListener('click', () => {
+      generatePrompt();
+      showToast(currentLang === 'id' ? 'Prompt diperbarui!' : 'Prompt refreshed!', 'info');
+    });
+    document.getElementById('copyPromptBtn').addEventListener('click', () => {
+      copyTextSafe(
+        document.getElementById('promptResultBox').textContent,
+        currentLang === 'id' ? 'Prompt AI berhasil disalin ke clipboard!' : 'AI Prompt copied to clipboard!'
+      );
+    });
+
+    // Storyboard Studio
+    function renderStoryboardFields() {
+      const saved = JSON.parse(localStorage.getItem('adva_storyboard') || '["","","",""]');
+      const scenes = currentLang === 'id'
+        ? [
+            ['Adegan 1 • Pembuka / Hook (0–5 detik)', 'Contoh: Video udara/gerbang desa + teks besar "Tahukah kamu surga tersembunyi di Desa kami?"'],
+            ['Adegan 2 • Potensi Utama (5–20 detik)', 'Contoh: Proses pembuatan kopi lokal / aktivitas warga UMKM yang ramah'],
+            ['Adegan 3 • Manfaat & Keunggulan (20–45 detik)', 'Contoh: Testimoni singkat pengunjung atau detail kualitas produk asli desa'],
+            ['Adegan 4 • Ajakan / CTA (45–60 detik)', 'Contoh: Info lokasi Google Maps, nomor kontak BUMDes, dan ajakan berkunjung']
+          ]
+        : [
+            ['Scene 1 • Hook (0–5 sec)', 'e.g., Village entrance shot + bold title "Discover our village\'s hidden gem!"'],
+            ['Scene 2 • Core Potential (5–20 sec)', 'e.g., Local artisans crafting MSME products or scenic farmland'],
+            ['Scene 3 • Benefits & Proof (20–45 sec)', 'e.g., Visitor highlight or authentic quality of village produce'],
+            ['Scene 4 • Call to Action (45–60 sec)', 'e.g., Google Maps pin, BUMDes contact info, and invitation to visit']
+          ];
+
+      document.getElementById('storyboardFields').innerHTML = scenes.map((sc, i) => `
+        <div>
+          <label class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1" for="sceneInput_${i}">${sc[0]}</label>
+          <textarea id="sceneInput_${i}" rows="2" oninput="saveStoryboardLocal()" placeholder="${sc[1]}" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs sm:text-sm outline-none focus:ring-2 focus:ring-teal-500">${escapeHtml(saved[i] || '')}</textarea>
+        </div>
+      `).join('');
+    }
+
+    window.saveStoryboardLocal = function() {
+      const arr = [0, 1, 2, 3].map(i => document.getElementById(`sceneInput_${i}`)?.value || '');
+      localStorage.setItem('adva_storyboard', JSON.stringify(arr));
+    };
+
+    document.getElementById('copyStoryBtn').addEventListener('click', () => {
+      const lines = [0, 1, 2, 3].map(i => {
+        const val = document.getElementById(`sceneInput_${i}`).value.trim() || '-';
+        return `Adegan ${i + 1}: ${val}`;
+      }).join('\n\n');
+      copyTextSafe(
+        `STORYBOARD VIDEO PROMOSI DESA (AI Digital Village Academy)\n==================================================\n${lines}`,
+        currentLang === 'id' ? 'Storyboard 4 adegan berhasil disalin!' : '4-scene storyboard copied!'
+      );
+    });
+
+    // =========================================================================
+    // 5. SECTION 4: FINAL PROJECT SUBMISSION (TUGAS)
+    // =========================================================================
+    function loadSavedTask() {
+      try {
+        const t = JSON.parse(localStorage.getItem('adva_task') || 'null');
+        if (!t) return;
+        document.getElementById('taskParticipantName').value = t.participantName || '';
+        document.getElementById('taskProjectTitle').value = t.projectTitle || '';
+        document.getElementById('taskVideoLink').value = t.videoLink || '';
+        document.getElementById('taskScriptSummary').value = t.scriptSummary || '';
+        updateTaskStatusUI(t);
+      } catch (e) {}
+    }
+
+    function updateTaskStatusUI(t) {
+      const badge = document.getElementById('taskStatusBadge');
+      const summary = document.getElementById('taskStatusSummary');
+      badge.textContent = t.submitted ? 'Terkirim ke Fasilitator ✓' : 'Draft Tersimpan';
+      badge.className = t.submitted
+        ? 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300'
+        : 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300';
+
+      summary.innerHTML = `<strong>${escapeHtml(t.projectTitle)}</strong> oleh ${escapeHtml(t.participantName)}<br/><span class="text-[11px] break-all text-blue-600 dark:text-blue-400">${escapeHtml(t.videoLink)}</span>`;
+    }
+
+    function getTaskFormValues(submitted) {
+      return {
+        participantName: document.getElementById('taskParticipantName').value.trim(),
+        projectTitle: document.getElementById('taskProjectTitle').value.trim(),
+        videoLink: document.getElementById('taskVideoLink').value.trim(),
+        scriptSummary: document.getElementById('taskScriptSummary').value.trim(),
+        submitted
+      };
+    }
+
+    document.getElementById('taskSaveLocalBtn').addEventListener('click', () => {
+      const t = getTaskFormValues(false);
+      if (!t.participantName || !t.projectTitle) {
+        showToast(currentLang === 'id' ? 'Isi minimal Nama Peserta & Judul Proyek.' : 'Fill in at least Participant Name & Project Title.', 'error');
+        return;
+      }
+      localStorage.setItem('adva_task', JSON.stringify(t));
+      updateTaskStatusUI(t);
+      showToast(currentLang === 'id' ? 'Draft tugas akhir tersimpan di browser.' : 'Final project draft saved locally.', 'info');
+    });
+
+    document.getElementById('taskForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const t = getTaskFormValues(true);
+      if (!t.participantName || !t.projectTitle || !t.videoLink || !t.scriptSummary) {
+        showToast(currentLang === 'id' ? 'Mohon lengkapi semua kolom pengumpulan tugas akhir.' : 'Please complete all final project fields.', 'error');
+        return;
+      }
+
+      localStorage.setItem('adva_task', JSON.stringify(t));
+      updateTaskStatusUI(t);
+
+      if (!document.getElementById('certNameInput').value.trim()) {
+        document.getElementById('certNameInput').value = t.participantName;
+        drawCertificate();
+      }
+
+      const waMsg = `Halo Fasilitator *AI Digital Village Academy*,\nSaya mengumpulkan *Tugas Akhir Video Promosi Desa*:\n\n` +
+        `• *Nama Peserta:* ${t.participantName}\n` +
+        `• *Judul Proyek:* ${t.projectTitle}\n` +
+        `• *Link Video:* ${t.videoLink}\n` +
+        `• *Ringkasan Naskah:*\n${t.scriptSummary}\n\n` +
+        `Mohon evaluasi untuk penerbitan E-Sertifikat. Terima kasih!`;
+
+      const url = `https://wa.me/628551236277?text=${encodeURIComponent(waMsg)}`;
+      showToast(currentLang === 'id' ? 'Tugas tersimpan! Membuka WhatsApp Fasilitator...' : 'Project saved! Opening Facilitator WhatsApp...');
+      window.open(url, '_blank', 'noopener');
+    });
+
+    // =========================================================================
+    // 7. SECTION 5: HIGH-RESOLUTION PNG E-CERTIFICATE GENERATOR
+    //    WITH W3 ACADEMY 2026 TOP LOGO (LOGON00E_3.png), HANDWRITTEN SIGNATURE & SEAL
+    // =========================================================================
+    let processedTopLogoCanvas = null;
+    let processedSignatureCanvas = null;
+    let processedSealCanvas = null;
+
+    function loadTransparentAssets() {
+      // 0. Load & key out pure white background from LOGON00E_3.png for certificate header
+      const logoImg = new Image();
+      logoImg.crossOrigin = 'anonymous';
+      logoImg.onload = () => {
+        try {
+          const off = document.createElement('canvas');
+          off.width = logoImg.naturalWidth || logoImg.width;
+          off.height = logoImg.naturalHeight || logoImg.height;
+          const octx = off.getContext('2d');
+          octx.drawImage(logoImg, 0, 0);
+          const imgData = octx.getImageData(0, 0, off.width, off.height);
+          const d = imgData.data;
+
+          for (let i = 0; i < d.length; i += 4) {
+            const r = d[i], g = d[i + 1], b = d[i + 2];
+            const minChannel = Math.min(r, g, b);
+            if (minChannel > 238) {
+              d[i + 3] = 0;
+            } else if (minChannel > 210) {
+              d[i + 3] = Math.round(((238 - minChannel) / 28) * 255);
+            }
+          }
+          octx.putImageData(imgData, 0, 0);
+          processedTopLogoCanvas = off;
+          drawCertificate();
+        } catch (err) {
+          processedTopLogoCanvas = null;
+        }
+      };
+      logoImg.onerror = () => { processedTopLogoCanvas = null; };
+      logoImg.src = 'LOGON00E_3.png';
+
+      // 1. Load & key out light paper background from handwritten signature image
+      const sigImg = new Image();
+      sigImg.crossOrigin = 'anonymous';
+      sigImg.onload = () => {
+        try {
+          const off = document.createElement('canvas');
+          off.width = sigImg.naturalWidth || sigImg.width;
+          off.height = sigImg.naturalHeight || sigImg.height;
+          const octx = off.getContext('2d');
+          octx.drawImage(sigImg, 0, 0);
+          const imgData = octx.getImageData(0, 0, off.width, off.height);
+          const d = imgData.data;
+
+          for (let i = 0; i < d.length; i += 4) {
+            const r = d[i], g = d[i + 1], b = d[i + 2];
+            const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+            if (lum > 145) {
+              d[i + 3] = 0;
+            } else {
+              d[i] = 10;
+              d[i + 1] = 28;
+              d[i + 2] = 68;
+              d[i + 3] = Math.min(255, Math.round((155 - lum) * 2.5));
+            }
+          }
+          octx.putImageData(imgData, 0, 0);
+          processedSignatureCanvas = off;
+          drawCertificate();
+        } catch (err) {
+          processedSignatureCanvas = null;
+        }
+      };
+      sigImg.onerror = () => { processedSignatureCanvas = null; };
+      sigImg.src = 'WhatsApp Image 2023-11-13 at 09.00.01.jpeg';
+
+      // 2. Load & key out black background from official PT WEB Digital Marketing circular seal
+      const sealImg = new Image();
+      sealImg.crossOrigin = 'anonymous';
+      sealImg.onload = () => {
+        try {
+          const off = document.createElement('canvas');
+          off.width = sealImg.naturalWidth || sealImg.width;
+          off.height = sealImg.naturalHeight || sealImg.height;
+          const octx = off.getContext('2d');
+          octx.drawImage(sealImg, 0, 0);
+          const imgData = octx.getImageData(0, 0, off.width, off.height);
+          const d = imgData.data;
+
+          for (let i = 0; i < d.length; i += 4) {
+            const r = d[i], g = d[i + 1], b = d[i + 2];
+            const maxChannel = Math.max(r, g, b);
+            if (maxChannel < 32) {
+              d[i + 3] = 0;
+            } else if (maxChannel < 75) {
+              d[i + 3] = Math.round(((maxChannel - 32) / 43) * 235);
+            } else {
+              d[i + 3] = 235;
+            }
+          }
+          octx.putImageData(imgData, 0, 0);
+          processedSealCanvas = off;
+          drawCertificate();
+        } catch (err) {
+          processedSealCanvas = null;
+        }
+      };
+      sealImg.onerror = () => { processedSealCanvas = null; };
+      sealImg.src = 'PT WEB Digital Marketing Seal (1).jpg';
+    }
+
+    function drawFallbackTopAcademyLogo(ctx, cx, cy) {
+      ctx.save();
+      ctx.translate(cx, cy);
+
+      // Pixel cubes above W3
+      const cubes = [
+        [-22, -48, 7, '#0284c7'],
+        [-10, -56, 8, '#38bdf8'],
+        [2, -62, 7, '#0284c7'],
+        [0, -48, 8, '#2563eb'],
+        [-12, -38, 7, '#38bdf8']
+      ];
+      cubes.forEach(([x, y, s, col]) => {
+        ctx.fillStyle = col;
+        ctx.fillRect(x, y, s, s);
+      });
+
+      // Silver C-ring arc
+      ctx.strokeStyle = '#94a3b8';
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      ctx.arc(24, -6, 32, -Math.PI * 0.58, Math.PI * 0.52);
+      ctx.stroke();
+
+      // Blue W3 typography
+      const grad = ctx.createLinearGradient(-45, -35, 45, 25);
+      grad.addColorStop(0, '#38bdf8');
+      grad.addColorStop(0.5, '#0284c7');
+      grad.addColorStop(1, '#1e3a8a');
+      ctx.fillStyle = grad;
+      ctx.font = '900 54px Inter, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('W3', -2, -4);
+
+      // PT WEB DIGITAL MARKETING caption
+      ctx.fillStyle = '#1e3a8a';
+      ctx.font = '900 18px Inter, sans-serif';
+      ctx.fillText('PT WEB', 0, 32);
+
+      ctx.fillStyle = '#475569';
+      ctx.font = '700 10.5px Inter, sans-serif';
+      ctx.fillText('— DIGITAL MARKETING —', 0, 48);
+
+      ctx.restore();
+    }
+
+    function drawOfficialSeal(ctx, cx, cy, radius) {
+      if (processedSealCanvas) {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(-0.12);
+        ctx.globalAlpha = 0.88;
+        ctx.drawImage(processedSealCanvas, -radius, -radius, radius * 2, radius * 2);
+        ctx.restore();
+        return;
+      }
+
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(-0.12);
+      ctx.globalAlpha = 0.86;
+
+      // Double circular blue stamp border
+      ctx.strokeStyle = '#0b4fd6';
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.arc(0, 0, radius, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(0, 0, radius - 8, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Curved top text: "PT WEB"
+      const drawTopArcText = (text, r, startAngle, endAngle, fontSize) => {
+        ctx.save();
+        ctx.fillStyle = '#0b4fd6';
+        ctx.font = `900 ${fontSize}px Inter, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        const step = (endAngle - startAngle) / Math.max(1, text.length - 1);
+        for (let i = 0; i < text.length; i++) {
+          const angle = startAngle + i * step;
+          ctx.save();
+          ctx.rotate(angle);
+          ctx.translate(0, -r);
+          ctx.fillText(text[i], 0, 0);
+          ctx.restore();
+        }
+        ctx.restore();
+      };
+
+      drawTopArcText('PT WEB', radius - 20, -0.58, 0.58, 22);
+
+      // Curved bottom text: "INOVASI • STRATEGI • SOLUSI"
+      const drawBottomArcText = (text, r, startAngle, endAngle, fontSize) => {
+        ctx.save();
+        ctx.fillStyle = '#0b4fd6';
+        ctx.font = `800 ${fontSize}px Inter, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        const step = (endAngle - startAngle) / Math.max(1, text.length - 1);
+        for (let i = 0; i < text.length; i++) {
+          const angle = startAngle - i * step;
+          ctx.save();
+          ctx.rotate(angle);
+          ctx.translate(0, r);
+          ctx.fillText(text[i], 0, 0);
+          ctx.restore();
+        }
+        ctx.restore();
+      };
+
+      drawBottomArcText('INOVASI • STRATEGI • SOLUSI', radius - 20, 0.92, -0.92, 11.5);
+
+      // Center W3 Emblem + Digital Pixel Squares
+      ctx.fillStyle = '#0284c7';
+      ctx.font = '900 44px Inter, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('W3', 0, -14);
+
+      const pixels = [[-16, -42, 5], [-8, -48, 6], [-22, -35, 4], [-2, -39, 5]];
+      pixels.forEach(([px, py, s]) => ctx.fillRect(px, py, s, s));
+
+      // Center horizontal ribbon "DIGITAL MARKETING"
+      const bw = radius * 1.92;
+      const bh = 26;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(-bw / 2, 6, bw, bh);
+      ctx.strokeStyle = '#0b4fd6';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(-bw / 2, 6, bw, bh);
+
+      ctx.fillStyle = '#0b4fd6';
+      ctx.font = '900 13.5px Inter, sans-serif';
+      ctx.fillText('★  DIGITAL MARKETING  ★', 0, 20);
+
+      ctx.restore();
+    }
+
+    function drawHandwrittenSignature(ctx, cx, cy) {
+      if (processedSignatureCanvas) {
+        ctx.save();
+        ctx.drawImage(processedSignatureCanvas, cx - 125, cy - 42, 250, 84);
+        ctx.restore();
+        return;
+      }
+
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.strokeStyle = '#0c1d3a';
+      ctx.lineWidth = 3.4;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      // Left large sweeping loop ("L")
+      ctx.beginPath();
+      ctx.moveTo(-118, 8);
+      ctx.bezierCurveTo(-132, -26, -32, -48, -22, -16);
+      ctx.bezierCurveTo(-14, 14, -76, 44, -96, 18);
+      ctx.bezierCurveTo(-108, 2, -62, -18, -14, -18);
+      ctx.stroke();
+
+      // Middle vertical flourishes ("atif")
+      ctx.beginPath();
+      ctx.moveTo(-14, -22);
+      ctx.bezierCurveTo(-22, 4, -28, 26, -18, 24);
+      ctx.bezierCurveTo(-10, 22, -4, -14, -2, -22);
+      ctx.bezierCurveTo(-4, 2, -2, 16, 4, 14);
+      ctx.bezierCurveTo(10, 12, 14, -12, 16, -22);
+      ctx.lineTo(18, 36);
+      ctx.moveTo(-6, 8);
+      ctx.bezierCurveTo(2, 2, 14, 0, 24, 0);
+      ctx.stroke();
+
+      // Right bold "S" + "afruddin" cursive flow
+      ctx.beginPath();
+      ctx.moveTo(52, -28);
+      ctx.bezierCurveTo(38, -44, 24, -28, 36, -12);
+      ctx.bezierCurveTo(48, 4, 44, 22, 24, 18);
+      ctx.moveTo(40, -34);
+      ctx.bezierCurveTo(64, -36, 72, -12, 54, 4);
+      ctx.bezierCurveTo(44, 12, 62, 16, 70, -4);
+      ctx.bezierCurveTo(74, 10, 82, 14, 90, -16);
+      ctx.bezierCurveTo(96, -24, 86, 14, 78, 18);
+      ctx.bezierCurveTo(72, 20, 88, 6, 102, -4);
+      ctx.bezierCurveTo(104, 12, 112, 16, 124, 4);
+      ctx.stroke();
+
+      // Accent dot/tick on top right
+      ctx.beginPath();
+      ctx.moveTo(116, -14);
+      ctx.lineTo(122, -21);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    function drawCertificate() {
+      const canvas = document.getElementById('certificateCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const W = 1600;
+      const H = 1130;
+      canvas.width = W;
+      canvas.height = H;
+
+      const regSaved = (() => {
+        try { return JSON.parse(localStorage.getItem('adva_participant') || 'null'); } catch (e) { return null; }
+      })();
+
+      const participantName = document.getElementById('certNameInput').value.trim()
+        || (regSaved && regSaved.name)
+        || 'NAMA PESERTA PELATIHAN';
+
+      const origin = document.getElementById('certOriginInput').value.trim()
+        || (regSaved && regSaved.village)
+        || 'Desa Digital / Kota / Kabupaten';
+
+      const defaultCity = extractCityOrVillageLabel(origin);
+      const issueDate = document.getElementById('certDateInput').value.trim()
+        || `${defaultCity}, ${currentLang === 'id' ? '13 Desember 2026' : 'December 13, 2026'}`;
+
+      const verifyId = computeCertificateId(participantName, origin);
+      const verifyLabelEl = document.getElementById('certVerifyIdLabel');
+      if (verifyLabelEl) verifyLabelEl.textContent = `ID: ${verifyId}`;
+
+      // 1. Background Base
+      const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+      bgGrad.addColorStop(0, '#ffffff');
+      bgGrad.addColorStop(0.5, '#f8fafc');
+      bgGrad.addColorStop(1, '#eef6ff');
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, W, H);
+
+      // 2. Corner Royal Navy & Teal Accents
+      ctx.fillStyle = '#0b1f44';
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(420, 0);
+      ctx.lineTo(0, 320);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = '#0d9488';
+      ctx.beginPath();
+      ctx.moveTo(W, H);
+      ctx.lineTo(W - 420, H);
+      ctx.lineTo(W, H - 320);
+      ctx.closePath();
+      ctx.fill();
+
+      // Gold diagonal ribbons
+      ctx.fillStyle = '#f59e0b';
+      ctx.beginPath();
+      ctx.moveTo(420, 0);
+      ctx.lineTo(455, 0);
+      ctx.lineTo(0, 348);
+      ctx.lineTo(0, 320);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.moveTo(W - 420, H);
+      ctx.lineTo(W - 455, H);
+      ctx.lineTo(W, H - 348);
+      ctx.lineTo(W, H - 320);
+      ctx.closePath();
+      ctx.fill();
+
+      // 3. Outer & Inner Ornamental Borders
+      ctx.strokeStyle = '#1e3a8a';
+      ctx.lineWidth = 6;
+      ctx.strokeRect(44, 44, W - 88, H - 88);
+
+      ctx.strokeStyle = '#f59e0b';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(60, 60, W - 120, H - 120);
+
+      // 4. Top Center W3 PT WEB Digital Marketing Logo (LOGON00E_3.png) + Title
+      ctx.textAlign = 'center';
+      if (processedTopLogoCanvas) {
+        ctx.drawImage(processedTopLogoCanvas, W / 2 - 86, 68, 172, 134);
+      } else {
+        drawFallbackTopAcademyLogo(ctx, W / 2, 128);
+      }
+
+      ctx.fillStyle = '#0d9488';
+      ctx.font = '800 20px Inter, sans-serif';
+      ctx.fillText('AI DIGITAL VILLAGE • PT WEB DIGITAL MARKETING', W / 2, 218);
+
+      ctx.fillStyle = '#0b1f44';
+      ctx.font = '900 58px Georgia, serif';
+      ctx.fillText(currentLang === 'id' ? 'SERTIFIKAT KELULUSAN' : 'CERTIFICATE OF COMPLETION', W / 2, 282);
+
+      // Gold divider line
+      const lineGrad = ctx.createLinearGradient(W / 2 - 260, 0, W / 2 + 260, 0);
+      lineGrad.addColorStop(0, 'rgba(245,158,11,0)');
+      lineGrad.addColorStop(0.5, '#f59e0b');
+      lineGrad.addColorStop(1, 'rgba(245,158,11,0)');
+      ctx.fillStyle = lineGrad;
+      ctx.fillRect(W / 2 - 260, 302, 520, 4);
+
+      ctx.fillStyle = '#475569';
+      ctx.font = '600 21px Inter, sans-serif';
+      ctx.fillText(`Nomor: ${verifyId} / W3-CERT`, W / 2, 336);
+
+      // 5. Recipient Subtitle & Name
+      ctx.fillStyle = '#334155';
+      ctx.font = '500 25px Inter, sans-serif';
+      ctx.fillText(
+        currentLang === 'id' ? 'Dengan bangga diberikan kepada:' : 'This certificate is proudly presented to:',
+        W / 2,
+        395
+      );
+
+      // Dynamic font size for long names
+      let nameFontSize = 60;
+      if (participantName.length > 28) nameFontSize = 46;
+      if (participantName.length > 38) nameFontSize = 38;
+
+      ctx.fillStyle = '#1d4ed8';
+      ctx.font = `italic 700 ${nameFontSize}px Georgia, serif`;
+      ctx.fillText(participantName, W / 2, 475);
+
+      // Underline beneath recipient name
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 430, 495);
+      ctx.lineTo(W / 2 + 430, 495);
+      ctx.stroke();
+
+      // Origin / Village / City badge line
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 25px Inter, sans-serif';
+      const originPrefix = currentLang === 'id' ? 'Asal Desa / Kota: ' : 'Village / City: ';
+      ctx.fillText(`${originPrefix}${origin}`, W / 2, 538);
+
+      // 6. Program Description
+      ctx.fillStyle = '#334155';
+      ctx.font = '400 23px Inter, sans-serif';
+      const descLine1 = currentLang === 'id'
+        ? 'Telah berhasil menyelesaikan pelatihan intensif & tugas akhir video promosi desa pada program:'
+        : 'Has successfully completed the intensive training & village promotion video project in:';
+      ctx.fillText(descLine1, W / 2, 596);
+
+      ctx.fillStyle = '#0b1f44';
+      ctx.font = '800 28px Inter, sans-serif';
+      ctx.fillText('“AI untuk Desa, Desa Lebih Maju! — Belajar • Praktik • Berkarya”', W / 2, 642);
+
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 20px Inter, sans-serif';
+      ctx.fillText(
+        '6 Modul Inti: Mengenal AI Desa • Konten AI • Desain Poster • Video Promosi 9:16 • Digitalisasi Desa • Proyek Akhir',
+        W / 2,
+        684
+      );
+
+      // 7. Gold Verification Badge (Left Bottom)
+      const badgeX = 310;
+      const badgeY = 885;
+      ctx.beginPath();
+      ctx.arc(badgeX, badgeY, 72, 0, Math.PI * 2);
+      ctx.fillStyle = '#fef3c7';
+      ctx.fill();
+      ctx.lineWidth = 5;
+      ctx.strokeStyle = '#f59e0b';
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(badgeX, badgeY, 58, 0, Math.PI * 2);
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = '#d97706';
+      ctx.stroke();
+
+      ctx.fillStyle = '#92400e';
+      ctx.font = '900 18px Inter, sans-serif';
+      ctx.fillText('VERIFIED', badgeX, badgeY - 10);
+      ctx.font = '800 15px Inter, sans-serif';
+      ctx.fillText('AI DIGITAL', badgeX, badgeY + 12);
+      ctx.font = '700 14px Inter, sans-serif';
+      ctx.fillText('VILLAGE', badgeX, badgeY + 32);
+
+      // 8. Motto (Center Bottom)
+      ctx.fillStyle = '#0d9488';
+      ctx.font = 'italic 700 21px Georgia, serif';
+      ctx.fillText('“Bersama AI, Wujudkan Desa Digital yang Mandiri”', W / 2 - 45, 905);
+
+      // 9. Signature & Official PT WEB Digital Marketing Circular Seal (Right Bottom)
+      const signX = W - 365;
+
+      // Auto-synced City & Date line directly above signer title
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 20px Inter, sans-serif';
+      ctx.fillText(issueDate, signX, 768);
+
+      ctx.fillStyle = '#334155';
+      ctx.font = '600 19px Inter, sans-serif';
+      ctx.fillText(currentLang === 'id' ? 'Pemateri & Penyelenggara,' : 'Lead Trainer & Organizer,', signX, 798);
+
+      // Circular blue PT WEB DIGITAL MARKETING seal overlapping left side of signature
+      drawOfficialSeal(ctx, signX - 118, 876, 82);
+
+      // Handwritten signature of Latif Safruddin
+      drawHandwrittenSignature(ctx, signX + 12, 868);
+
+      ctx.fillStyle = '#0b1f44';
+      ctx.font = '900 25px Inter, sans-serif';
+      ctx.fillText('Latif Safruddin', signX, 942);
+
+      ctx.strokeStyle = '#0b1f44';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(signX - 145, 952);
+      ctx.lineTo(signX + 145, 952);
+      ctx.stroke();
+
+      ctx.fillStyle = '#475569';
+      ctx.font = '700 18px Inter, sans-serif';
+      ctx.fillText('Founder PT Web Digital Marketing', signX, 980);
+    }
+
+    document.getElementById('downloadCertBtn').addEventListener('click', () => {
+      const nameVal = document.getElementById('certNameInput').value.trim();
+      if (!nameVal) {
+        showToast(currentLang === 'id' ? 'Masukkan nama lengkap Anda terlebih dahulu.' : 'Please enter your full name first.', 'error');
+        document.getElementById('certNameInput').focus();
+        return;
+      }
+      drawCertificate();
+      const canvas = document.getElementById('certificateCanvas');
+      const link = document.createElement('a');
+      const safeFileName = nameVal.replace(/[^a-zA-Z0-9_-]/g, '_');
+      link.download = `Sertifikat_AI_Digital_Village_${safeFileName}.png`;
+      link.href = canvas.toDataURL('image/png', 1.0);
+      link.click();
+      showToast(currentLang === 'id' ? 'E-Sertifikat PNG resolusi tinggi berhasil diunduh!' : 'High-resolution PNG E-Certificate downloaded!');
+    });
+
+    // =========================================================================
+    // 7. SECTION 6: PARTICIPANT REVIEWS & STAR RATING
+    // =========================================================================
+    let selectedStar = 5;
+
+    function setStarRating(val) {
+      selectedStar = val;
+      document.getElementById('starValueText').textContent = `(${val}/5)`;
+      document.querySelectorAll('.star-btn').forEach(btn => {
+        const s = Number(btn.getAttribute('data-star'));
+        btn.classList.toggle('text-amber-400', s <= val);
+        btn.classList.toggle('text-slate-300', s > val);
+        btn.classList.toggle('dark:text-slate-600', s > val);
+      });
+    }
+
+    document.querySelectorAll('.star-btn').forEach(btn => {
+      btn.addEventListener('click', () => setStarRating(Number(btn.getAttribute('data-star'))));
+    });
+
+    function getAllReviews() {
+      try {
+        const custom = JSON.parse(localStorage.getItem('adva_reviews') || '[]');
+        return [...custom, ...defaultReviews];
+      } catch (e) {
+        return defaultReviews;
+      }
+    }
+
+    function renderReviews() {
+      const all = getAllReviews();
+      const avg = (all.reduce((sum, r) => sum + Number(r.rating || 5), 0) / all.length).toFixed(1);
+      document.getElementById('avgRatingDisplay').textContent = `${avg} / 5.0`;
+      document.getElementById('reviewCountBadge').textContent = currentLang === 'id' ? `${all.length} Ulasan` : `${all.length} Reviews`;
+
+      document.getElementById('reviewsList').innerHTML = all.map(r => {
+        const stars = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+        return `
+          <article class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-3">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-amber-400 text-sm tracking-wider">${stars}</span>
+                <span class="text-[11px] text-slate-400">${escapeHtml(r.date || '2026')}</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">“${escapeHtml(r.comment)}”</p>
+            </div>
+            <div class="pt-2 border-t border-slate-200/70 dark:border-slate-700/70 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-600 to-teal-500 text-white font-black text-xs flex items-center justify-center shrink-0">
+                ${escapeHtml((r.name || 'P').charAt(0).toUpperCase())}
+              </div>
+              <div class="min-w-0">
+                <div class="font-bold text-xs text-slate-900 dark:text-white truncate">${escapeHtml(r.name)}</div>
+                <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${escapeHtml(r.role)}</div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('reviewForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('reviewName').value.trim();
+      const role = document.getElementById('reviewRole').value.trim();
+      const comment = document.getElementById('reviewComment').value.trim();
+
+      if (!name || !role || !comment) {
+        showToast(currentLang === 'id' ? 'Lengkapi nama, peran/desa, dan komentar ulasan Anda.' : 'Please complete your name, role/village, and comment.', 'error');
+        return;
+      }
+
+      const custom = JSON.parse(localStorage.getItem('adva_reviews') || '[]');
+      custom.unshift({
+        name,
+        role,
+        rating: selectedStar,
+        comment,
+        date: currentLang === 'id' ? 'Baru saja' : 'Just now'
+      });
+      localStorage.setItem('adva_reviews', JSON.stringify(custom));
+
+      document.getElementById('reviewComment').value = '';
+      renderReviews();
+      showToast(currentLang === 'id' ? 'Terima kasih! Ulasan Anda telah ditampilkan.' : 'Thank you! Your review has been published.');
+    });
+
+    // =========================================================================
+    // 8. ACTIVE NAVIGATION HIGHLIGHT ON SCROLL & XSS ESCAPE
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    const sectionIds = ['daftar', 'profil', 'materi', 'tugas', 'sertifikat', 'review'];
+    window.addEventListener('scroll', () => {
+      const scrollPos = window.scrollY + 140;
+      let activeId = 'daftar';
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollPos) {
+          activeId = id;
+        }
+      }
+      document.querySelectorAll('.nav-link').forEach(link => {
+        const target = link.getAttribute('data-nav');
+        if (target === activeId) {
+          link.classList.add('bg-blue-600', 'text-white');
+          link.classList.remove('text-slate-600', 'dark:text-slate-300', 'bg-slate-100', 'dark:bg-slate-800');
+        } else {
+          link.classList.remove('bg-blue-600', 'text-white', 'bg-blue-50', 'text-blue-700', 'dark:bg-blue-950/60', 'dark:text-blue-300');
+          link.classList.add('text-slate-600', 'dark:text-slate-300');
+        }
+      });
+    }, { passive: true });
+
+    // =========================================================================
+    // 9. INITIALIZATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      loadTransparentAssets();
+      applyLanguage();
+      loadParticipantData();
+      loadSavedTask();
+      setStarRating(5);
+      drawCertificate();
+    });
+  </script>
+</body>
+</html>
